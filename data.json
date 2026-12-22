@@ -369,6 +369,54 @@
  ],
  "projects": [
   {
+   "id": "pmxyxvsyqjcg8",
+   "section": "advertising",
+   "title": "Publicidad de Electrolit",
+   "tag": "Ad",
+   "year": "2026",
+   "summary": "Hecho en Blender y Davinci Resolve",
+   "body": "Concepto no oficial",
+   "link": "",
+   "media": [
+    {
+     "id": "images/remder-2-improved-plastic-c5p2u.png",
+     "kind": "image",
+     "name": "REMDER 2_IMPROVED PLASTIC.png",
+     "stage": "Packaging design"
+    },
+    {
+     "id": "images/remder-electrolit-twg9c.png",
+     "kind": "image",
+     "name": "REMDER Electrolit.png",
+     "stage": "Packaging design"
+    }
+   ],
+   "group": "",
+   "i18n": {
+    "es": {
+     "media": {},
+     "title": "Publicidad de Electrolit",
+     "tag": "Anuncio 3D de producto · Concepto · Hecho en Blender",
+     "summary": "Hecho en Blender y Davinci Resolve. Mostrando varios sabores de Electrolit",
+     "links": {
+      "https://www.tiktok.com/@pim_ash_3d/video/7719633339661028629?is_from_webapp=1&sender_device=pc&web_id=7719635067073365556": "Video Ad"
+     },
+     "body": "Concepto no oficial"
+    }
+   },
+   "links": [
+    {
+     "label": "Video Ad",
+     "url": "https://www.tiktok.com/@pim_ash_3d/video/7719633339661028629?is_from_webapp=1&sender_device=pc&web_id=7719635067073365556",
+     "big": true
+    }
+   ],
+   "coverId": "",
+   "award": "",
+   "coverPos": "",
+   "process": false
+  },
+  {
    "id": "pmw9sjrkkta5o",
    "section": "blender",
    "title": "Canyon Camp",
@@ -1753,6 +1801,63 @@
    }
   },
   {
+   "id": "a2",
+   "section": "advertising",
+   "title": "iPhone Concept Ad",
+   "year": "",
+   "tag": "3D product ad · Concept · Made in Blender",
+   "summary": "A 3D product spot for a pink iPhone, modeled, lit and animated in Blender.",
+   "body": "A short product commercial in the style of a tech launch: the camera glides around a pink iPhone in the dark, revealing the camera module, the side buttons, the edges and the screen frame in a series of close-ups.\n\nI modeled the phone, set up the studio lighting and animated the camera moves in Blender. This is a personal concept piece to practice product visualization, not a commissioned ad for Apple.",
+   "link": "",
+   "links": [
+    {
+     "label": "Video (TikTok)",
+     "url": "https://www.tiktok.com/@pim_ash_3d/video/7720033988735159553?is_from_webapp=1&sender_device=pc&web_id=7719635067073365556",
+     "big": true
+    }
+   ],
+   "media": [
+    {
+     "id": "images/iphone-ad.gif",
+     "kind": "image",
+     "stage": "Commercial"
+    },
+    {
+     "id": "images/iphone-render-1.jpg",
+     "kind": "image",
+     "stage": "3D render"
+    },
+    {
+     "id": "images/iphone-render-2.jpg",
+     "kind": "image",
+     "stage": "3D render"
+    }
+   ],
+   "coverId": "images/iphone-render-1.jpg",
+   "i18n": {
+    "es": {
+     "title": "Anuncio conceptual de iPhone",
+     "tag": "Anuncio 3D de producto · Concepto · Hecho en Blender",
+     "summary": "Un spot 3D de producto para un iPhone rosado, modelado, iluminado y animado en Blender.",
+     "body": "Concepto no oficial. Un comercial corto de producto al estilo de un lanzamiento tecnológico: la cámara se desliza alrededor de un iPhone rosado en la oscuridad y revela el módulo de cámaras, los botones laterales, los bordes y el marco de la pantalla en una serie de primeros planos.\n\nModelé el teléfono, monté la iluminación de estudio y animé los movimientos de cámara en Blender. Es una pieza conceptual personal para practicar visualización de productos, no un anuncio encargado por Apple.",
+     "media": {},
+     "links": {
+      "https://www.tiktok.com/@pim_ash_3d/video/7720033988735159553?is_from_webapp=1&sender_device=pc&web_id=7719635067073365556": "Video (TikTok)"
+     }
+    },
+    "zh": {
+     "title": "iPhone 概念广告",
+     "tag": "3D 产品广告 · 概念作品 · Blender 制作",
+     "summary": "一支为粉色 iPhone 制作的 3D 产品短片，在 Blender 中完成建模、打光和动画。",
+     "body": "一支科技发布会风格的产品短片：镜头在黑暗中环绕一部粉色 iPhone 滑动，通过一系列特写展示摄像头模组、侧边按键、机身边缘和屏幕边框。\n\n我在 Blender 中完成了手机建模、搭建棚拍灯光并制作镜头动画。这是一件用于练习产品可视化的个人概念作品，并非苹果公司委托的广告。"
+    }
+   },
+   "award": "",
+   "coverPos": "",
+   "process": false,
+   "group": ""
+  },
+  {
    "id": "a1",
    "section": "advertising",
    "title": "PIM Bandages",
@@ -1791,49 +1896,6 @@
      "tag": "第一支广告 · 原创角色 · Blender 制作",
      "summary": "\"史上最好的创可贴\"：我的第一支广告，由我创作的 Pio、Iko 和 Mill 三个角色主演。",
      "body": "每一片好创可贴都需要一位英雄，而我的需要三位。\n\nPIM 是我凭想象创作的三人组：小鸡 Pio、绵羊 Iko 和猫咪 Mill。三个名字合起来就是 PIM，他们也是我心中一部系列作品的开端。这盒创可贴是他们的第一份工作。\n\n这是我第一次制作广告。我画出角色，围绕他们设计包装（正面、侧面、挂钩片，甚至还有条形码），在 Blender 中把图案包裹到 3D 盒子上，并制作了开盒动画，让创可贴从盒子里飞出来。\n\n标语说明了一切：\"史上最好的创可贴\"。竖起大拇指，贴上一片，小伤小痛全都不见。"
-    }
-   }
-  },
-  {
-   "id": "a2",
-   "section": "advertising",
-   "title": "iPhone Concept Ad",
-   "year": "",
-   "tag": "3D product ad · Concept · Made in Blender",
-   "summary": "A 3D product spot for a pink iPhone, modeled, lit and animated in Blender.",
-   "body": "A short product commercial in the style of a tech launch: the camera glides around a pink iPhone in the dark, revealing the camera module, the side buttons, the edges and the screen frame in a series of close-ups.\n\nI modeled the phone, set up the studio lighting and animated the camera moves in Blender. This is a personal concept piece to practice product visualization, not a commissioned ad for Apple.",
-   "link": "",
-   "links": [],
-   "media": [
-    {
-     "id": "images/iphone-ad.gif",
-     "kind": "image",
-     "stage": "Commercial"
-    },
-    {
-     "id": "images/iphone-render-1.jpg",
-     "kind": "image",
-     "stage": "3D render"
-    },
-    {
-     "id": "images/iphone-render-2.jpg",
-     "kind": "image",
-     "stage": "3D render"
-    }
-   ],
-   "coverId": "images/iphone-render-1.jpg",
-   "i18n": {
-    "es": {
-     "title": "Anuncio conceptual de iPhone",
-     "tag": "Anuncio 3D de producto · Concepto · Hecho en Blender",
-     "summary": "Un spot 3D de producto para un iPhone rosado, modelado, iluminado y animado en Blender.",
-     "body": "Un comercial corto de producto al estilo de un lanzamiento tecnológico: la cámara se desliza alrededor de un iPhone rosado en la oscuridad y revela el módulo de cámaras, los botones laterales, los bordes y el marco de la pantalla en una serie de primeros planos.\n\nModelé el teléfono, monté la iluminación de estudio y animé los movimientos de cámara en Blender. Es una pieza conceptual personal para practicar visualización de productos, no un anuncio encargado por Apple."
-    },
-    "zh": {
-     "title": "iPhone 概念广告",
-     "tag": "3D 产品广告 · 概念作品 · Blender 制作",
-     "summary": "一支为粉色 iPhone 制作的 3D 产品短片，在 Blender 中完成建模、打光和动画。",
-     "body": "一支科技发布会风格的产品短片：镜头在黑暗中环绕一部粉色 iPhone 滑动，通过一系列特写展示摄像头模组、侧边按键、机身边缘和屏幕边框。\n\n我在 Blender 中完成了手机建模、搭建棚拍灯光并制作镜头动画。这是一件用于练习产品可视化的个人概念作品，并非苹果公司委托的广告。"
     }
    }
   },
