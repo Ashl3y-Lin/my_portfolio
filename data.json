@@ -574,11 +574,6 @@
      "id": "images/mairin-manual-mockups-2.jpg",
      "kind": "image",
      "stage": "Mockups"
-    },
-    {
-     "id": "images/mairin-award.jpg",
-     "kind": "image",
-     "stage": ""
     }
    ],
    "coverPos": "",
@@ -596,14 +591,15 @@
       "https://ashl3y-lin.github.io/mairin_web/": "Sitio web",
       "files/MAIRIN-Identity-Manual-EN.pdf": "Manual de identidad (PDF, inglés)",
       "files/MAIRIN-Identity-Manual-ES.pdf": "Manual de identidad (PDF, español)",
-      "https://instagram.com/mairinapp": "Instagram @mairinapp",
       "https://drive.google.com/file/d/1JSh0-kCTUsf7HAqNM4kMrXA86RS_P-gn/view?usp=sharing": "Brochure: antes y después del lanzamiento de la app",
       "https://docs.google.com/document/d/1GkM8IjHCSL1aoTE8ssd4Vd118tEy4AwIZFQnkJ4Ygoo/edit?usp=sharing": "Borradores y proceso de trabajo",
       "https://drive.google.com/drive/folders/1pHuNHvvmMehy3QPi7PZY0qcTmMEPm98N?usp=sharing": "Entregables del hackathon",
       "https://drive.google.com/drive/folders/1GdUyLRTrnp4xGKaGAiqJ3utM4pEPc6Ng?usp=sharing": "Íconos e ilustraciones",
       "https://drive.google.com/drive/folders/1ePjqkz0qsZZrgBjXkCwxkBzv-XRUs1tU?usp=sharing": "Posts de marketing",
-      "https://drive.google.com/drive/folders/1ltCRHtEZmRmSc9f5N9O183XS7-7Bm9sO?usp=sharing": "Stickers (Silhouette Studio)"
-     }
+      "https://drive.google.com/drive/folders/1ltCRHtEZmRmSc9f5N9O183XS7-7Bm9sO?usp=sharing": "Stickers (Silhouette Studio)",
+      "https://instagram.com/mairinapp": "Instagram @mairinapp"
+     },
+     "media": {}
     },
     "zh": {
      "tag": "女性健康应用",
@@ -1301,29 +1297,10 @@
    "links": [
     {
      "label": "Visit the Creatively Art Club website",
-     "url": "https://ashl3y-lin.github.io/Website_Creatively_Art_Club/",
-     "big": true
+     "url": "https://ashl3y-lin.github.io/Website_Creatively_Art_Club/"
     }
    ],
    "media": [
-    {
-     "id": "images/creatively-site-about.jpg",
-     "kind": "image",
-     "stage": "Website",
-     "caption": "About us: how the club started in 2021, and our 2023–2024 officer team."
-    },
-    {
-     "id": "images/creatively-site-members.jpg",
-     "kind": "image",
-     "stage": "Website",
-     "caption": "Our club members, from 30 in the first year to 60+."
-    },
-    {
-     "id": "images/creatively-site-events.jpg",
-     "kind": "image",
-     "stage": "Website",
-     "caption": "Our events, like our pirate-themed Fall Festival booth."
-    },
     {
      "id": "images/screenshot-2026-10-29-at-1-09-35-pm-seosq.png",
      "kind": "image",
@@ -1340,15 +1317,6 @@
       "https://ashl3y-lin.github.io/Website_Creatively_Art_Club/": "Visita el sitio web de Creatively Art Club"
      },
      "media": {
-      "images/creatively-site-about.jpg": {
-       "caption": "Sobre nosotros: cómo empezó el club en 2021 y nuestra directiva 2023–2024."
-      },
-      "images/creatively-site-members.jpg": {
-       "caption": "Los miembros del club: de 30 en el primer año a más de 60."
-      },
-      "images/creatively-site-events.jpg": {
-       "caption": "Nuestros eventos, como nuestro stand de piratas en el Fall Festival."
-      },
       "images/screenshot-2026-10-29-at-1-09-35-pm-seosq.png": {
        "caption": "LOGO"
       }
