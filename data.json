@@ -535,6 +535,11 @@
     {
      "label": "ArtStation",
      "url": "https://www.artstation.com/artwork/ndW244"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pRFKz",
+     "big": true
     }
    ],
    "award": "",
@@ -558,6 +563,49 @@
      "links": {}
     }
    }
+  },
+  {
+   "id": "pmy0i4tvg39r4",
+   "section": "blender",
+   "title": "Cat inside the box",
+   "tag": "Character · Animation",
+   "year": "2026",
+   "summary": "A cool cat in a box with hand-drawn outlines and a looping animation.",
+   "body": "Modeled a 3D cat and box in Blender and used Grease Pencil Line Art to give it a 2D cartoon look. Animated a seamless 60-frame idle loop (head bob, paws and box flaps with hooks) and optimized the scene from 530,000 to 18,400 triangles. Rendered in EEVEE and released on Gumroad.",
+   "link": "",
+   "media": [
+    {
+     "id": "images/cat-box-ki00h.gif",
+     "kind": "image",
+     "name": "Cat_Box.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/render-rw2tj.png",
+     "kind": "image",
+     "name": "Render.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "2d",
+   "links": [
+    {
+     "label": "Download it Gumroad for free!",
+     "url": "https://ashpim.gumroad.com/l/Cat_inside_box",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/egxVXD"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pRFPz"
+    }
+   ],
+   "award": "",
+   "coverPos": "",
+   "process": false
   },
   {
    "id": "pmy09nkoc07w9",
@@ -908,6 +956,11 @@
     {
      "label": "ArtStation",
      "url": "https://www.artstation.com/artwork/ndW244"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pRFKR",
+     "big": true
     }
    ],
    "award": "",
@@ -1489,6 +1542,39 @@
    }
   },
   {
+   "id": "v1",
+   "section": "blender",
+   "group": "2d",
+   "title": "Koi Yin-Yang",
+   "year": "",
+   "tag": "Illustration",
+   "summary": "A black and a white koi circling a lotus flower, in a flat, ink-outlined style.",
+   "body": "Made in Blender with a 2D, toon-shaded look: two koi forming a yin-yang around a pink lotus, over layered blue water shapes.",
+   "link": "",
+   "links": [],
+   "media": [
+    {
+     "id": "images/koi-yin-yang.jpg",
+     "kind": "image",
+     "stage": "Final render"
+    }
+   ],
+   "i18n": {
+    "es": {
+     "title": "Koi Yin-Yang",
+     "tag": "Ilustración",
+     "summary": "Un koi negro y uno blanco girando alrededor de una flor de loto, en un estilo plano con contornos de tinta.",
+     "body": "Hecho en Blender con un acabado 2D tipo toon: dos koi formando un yin-yang alrededor de un loto rosado, sobre capas de agua azul."
+    },
+    "zh": {
+     "title": "锦鲤阴阳",
+     "tag": "插画",
+     "summary": "一黑一白两条锦鲤环绕莲花，采用扁平的墨线描边风格。",
+     "body": "在 Blender 中以 2D 卡通着色风格制作：两条锦鲤围绕粉色莲花组成阴阳图案，下方是层叠的蓝色水纹。"
+    }
+   }
+  },
+  {
    "id": "b12",
    "section": "blender",
    "group": "3d",
@@ -1613,39 +1699,6 @@
        "caption": "完成的 3D 角色，在 Blender 中建模并渲染。"
       }
      }
-    }
-   }
-  },
-  {
-   "id": "v1",
-   "section": "blender",
-   "group": "2d",
-   "title": "Koi Yin-Yang",
-   "year": "",
-   "tag": "Illustration",
-   "summary": "A black and a white koi circling a lotus flower, in a flat, ink-outlined style.",
-   "body": "Made in Blender with a 2D, toon-shaded look: two koi forming a yin-yang around a pink lotus, over layered blue water shapes.",
-   "link": "",
-   "links": [],
-   "media": [
-    {
-     "id": "images/koi-yin-yang.jpg",
-     "kind": "image",
-     "stage": "Final render"
-    }
-   ],
-   "i18n": {
-    "es": {
-     "title": "Koi Yin-Yang",
-     "tag": "Ilustración",
-     "summary": "Un koi negro y uno blanco girando alrededor de una flor de loto, en un estilo plano con contornos de tinta.",
-     "body": "Hecho en Blender con un acabado 2D tipo toon: dos koi formando un yin-yang alrededor de un loto rosado, sobre capas de agua azul."
-    },
-    "zh": {
-     "title": "锦鲤阴阳",
-     "tag": "插画",
-     "summary": "一黑一白两条锦鲤环绕莲花，采用扁平的墨线描边风格。",
-     "body": "在 Blender 中以 2D 卡通着色风格制作：两条锦鲤围绕粉色莲花组成阴阳图案，下方是层叠的蓝色水纹。"
     }
    }
   },
