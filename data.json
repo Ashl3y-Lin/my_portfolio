@@ -478,6 +478,16 @@
      "links": {
       "https://ashpim.gumroad.com/l/Potato_Breads": "¡Descarga! (Gumroad)"
      }
+    },
+    "zh": {
+     "media": {},
+     "title": "可爱土豆面包",
+     "tag": "角色",
+     "summary": "两个戴着头带、带有柔和黏土质感的可爱土豆面包角色。",
+     "body": "我在 Blender 中制作了两个风格化的土豆面包角色，一个圆形，一个长形，带有头带、切片装饰和柔和的黏土质感材质。使用 Cycles 渲染了 5 秒的 360° 旋转动画。约 29,000 个三角面。",
+     "links": {
+      "https://ashpim.gumroad.com/l/Potato_Breads": "下载！(Gumroad)"
+     }
     }
    }
   },
@@ -522,8 +532,94 @@
      "summary": "Fan art estilo chibi de Stark, de Frieren: Más allá del final del viaje.",
      "body": "Modelé y esculpí un Stark chibi en Blender y rendericé una animación giratoria en Cycles. Fan art hecho para mi portafolio, no está a la venta. Frieren: Más allá del final del viaje fue creado por Kanehito Yamada y Tsukasa Abe.",
      "links": {}
+    },
+    "zh": {
+     "media": {},
+     "title": "修塔尔克（同人作品）",
+     "tag": "角色 · 同人",
+     "summary": "《葬送的芙莉莲》中修塔尔克的 Q 版同人作品。",
+     "body": "我在 Blender 中建模并雕刻了 Q 版修塔尔克，使用 Cycles 渲染了 360° 旋转动画。本作品为作品集用途的同人创作，不对外销售。《葬送的芙莉莲》原作者为山田钟人和阿部司。",
+     "links": {}
     }
    }
+  },
+  {
+   "id": "pmy09nkoc07w9",
+   "section": "blender",
+   "title": "Neighborhood",
+   "tag": "Diorama · Game kit",
+   "year": "2026",
+   "summary": "A tiny floating neighborhood with houses, cars and trees.",
+   "body": "Built a low poly suburban street in Blender: five orange-roofed houses, four colorful cars, trees, hedges and hanging rocks, organized in collections. Rendered in Cycles with a turntable and turned into an 8-piece game kit (FBX and GLB). Released on Gumroad.",
+   "link": "",
+   "media": [
+    {
+     "id": "images/neighborhood-render5-2twmi.png",
+     "kind": "image",
+     "name": "Neighborhood_Render5.png",
+     "stage": "Process"
+    },
+    {
+     "id": "images/neighborhood-render-j8tzh.png",
+     "kind": "image",
+     "name": "Neighborhood_Render.png",
+     "stage": "Process"
+    },
+    {
+     "id": "images/neighborhood-diorama-muebj.gif",
+     "kind": "image",
+     "name": "Neighborhood_Diorama.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/neighborhood-render4-ts2qy.png",
+     "kind": "image",
+     "name": "Neighborhood_Render4.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "lowpoly",
+   "links": [
+    {
+     "label": "Download it! (from Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/Neighborhood_LowPoly",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/ayLLBJ"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pREJW"
+    }
+   ],
+   "award": "",
+   "coverPos": "",
+   "process": false,
+   "i18n": {
+    "es": {
+     "media": {},
+     "title": "Vecindario",
+     "tag": "Diorama · Kit para juegos",
+     "summary": "Un pequeño vecindario flotante con casas, carros y árboles.",
+     "body": "Construí en Blender una calle residencial low poly: cinco casas con techos naranjas, cuatro carros de colores, árboles, setos y rocas colgantes, organizados en colecciones. La rendericé en Cycles con una animación giratoria y la convertí en un kit de 8 piezas para videojuegos (FBX y GLB). Disponible en Gumroad.",
+     "links": {
+      "https://ashpim.gumroad.com/l/Neighborhood_LowPoly": "¡Descarga! (Gumroad)"
+     }
+    },
+    "zh": {
+     "media": {},
+     "title": "小社区",
+     "tag": "微缩场景 · 游戏素材包",
+     "summary": "一个漂浮在空中的小社区，有房子、汽车和树木。",
+     "body": "我在 Blender 中搭建了一条低多边形住宅街道：五栋橙色屋顶的房子、四辆彩色汽车、树木、树篱和垂挂的岩石，并按集合整理。使用 Cycles 渲染了 360° 旋转动画，并制作成 8 件游戏素材包（FBX 和 GLB）。已在 Gumroad 上架。",
+     "links": {
+      "https://ashpim.gumroad.com/l/Neighborhood_LowPoly": "下载！(Gumroad)"
+     }
+    }
+   },
+   "coverId": ""
   },
   {
    "id": "pmy09pj8mvkuu",
@@ -577,72 +673,15 @@
      "links": {
       "https://ashpim.gumroad.com/l/Tropical_Island": "¡Descarga! (Gumroad)"
      }
-    }
-   }
-  },
-  {
-   "id": "pmy09nkoc07w9",
-   "section": "blender",
-   "title": "Neighborhood",
-   "tag": "Diorama · Game kit",
-   "year": "2026",
-   "summary": "A tiny floating neighborhood with houses, cars and trees.",
-   "body": "Built a low poly suburban street in Blender: five orange-roofed houses, four colorful cars, trees, hedges and hanging rocks, organized in collections. Rendered in Cycles with a turntable and turned into an 8-piece game kit (FBX and GLB). Released on Gumroad.",
-   "link": "",
-   "media": [
-    {
-     "id": "images/neighborhood-diorama-muebj.gif",
-     "kind": "image",
-     "name": "Neighborhood_Diorama.gif",
-     "stage": "Process"
     },
-    {
-     "id": "images/neighborhood-render-j8tzh.png",
-     "kind": "image",
-     "name": "Neighborhood_Render.png",
-     "stage": "Process"
-    },
-    {
-     "id": "images/neighborhood-render4-ts2qy.png",
-     "kind": "image",
-     "name": "Neighborhood_Render4.png",
-     "stage": "Process"
-    },
-    {
-     "id": "images/neighborhood-render5-2twmi.png",
-     "kind": "image",
-     "name": "Neighborhood_Render5.png",
-     "stage": "Process"
-    }
-   ],
-   "group": "lowpoly",
-   "links": [
-    {
-     "label": "Download it! (from Gumroad)",
-     "url": "https://ashpim.gumroad.com/l/Neighborhood_LowPoly",
-     "big": true
-    },
-    {
-     "label": "ArtStation",
-     "url": "https://www.artstation.com/artwork/ayLLBJ"
-    },
-    {
-     "label": "Sketchfab",
-     "url": "https://skfb.ly/pREJW"
-    }
-   ],
-   "award": "",
-   "coverPos": "",
-   "process": false,
-   "i18n": {
-    "es": {
+    "zh": {
      "media": {},
-     "title": "Vecindario",
-     "tag": "Diorama · Kit para juegos",
-     "summary": "Un pequeño vecindario flotante con casas, carros y árboles.",
-     "body": "Construí en Blender una calle residencial low poly: cinco casas con techos naranjas, cuatro carros de colores, árboles, setos y rocas colgantes, organizados en colecciones. La rendericé en Cycles con una animación giratoria y la convertí en un kit de 8 piezas para videojuegos (FBX y GLB). Disponible en Gumroad.",
+     "title": "热带岛屿",
+     "tag": "微缩场景 · 游戏素材包",
+     "summary": "一座郁郁葱葱的热带岛屿，有茅草屋、棕榈树和手绘地面。",
+     "body": "我在 Blender 中制作了一座细节丰富的低多边形热带岛屿，共 161 个物体，包括 44 棵棕榈树、茅草屋、植物和长满青苔的岩石，并绘制了手绘地面贴图。使用 Cycles 渲染了 360° 旋转动画，并拆分成 5 件游戏素材包。已在 Gumroad 上架。",
      "links": {
-      "https://ashpim.gumroad.com/l/Neighborhood_LowPoly": "¡Descarga! (Gumroad)"
+      "https://ashpim.gumroad.com/l/Tropical_Island": "下载！(Gumroad)"
      }
     }
    }
@@ -699,6 +738,16 @@
      "links": {
       "https://ashpim.gumroad.com/l/ArcGate": "¡Descarga! (Gumroad)"
      }
+    },
+    "zh": {
+     "media": {},
+     "title": "石拱门",
+     "tag": "微缩场景 · 游戏素材包",
+     "summary": "一座带有巨大石拱门、小船和垂挂树根的浮空岛。",
+     "body": "我在 Blender 中制作了一座低多边形浮空岛，包括石拱门、小船、树木、灌木和一个发光的圆环，全部用一张 512 像素的调色板上色。使用 Cycles 渲染了 360° 旋转动画，并拆分成 8 件游戏素材包（FBX 和 GLB）。场景共 16,810 个三角面。已在 Gumroad 上架。",
+     "links": {
+      "https://ashpim.gumroad.com/l/ArcGate": "下载！(Gumroad)"
+     }
     }
    }
   },
@@ -753,6 +802,16 @@
      "body": "Modelé en Blender una isla invernal low poly con un castillo, un puente, un bosque de pinos y rocas, usando una sola textura de paleta de colores. Convertí las piezas principales en un kit de 10 piezas para videojuegos (5,562 triángulos), lo exporté en FBX y GLB y lo probé en Unity 6. El diorama completo tiene 20,234 triángulos. Disponible en Gumroad.",
      "links": {
       "https://ashpim.gumroad.com/l/WinterCastle": "¡Descarga! (Gumroad)"
+     }
+    },
+    "zh": {
+     "media": {},
+     "title": "冬日城堡",
+     "tag": "微缩场景 · 游戏素材包",
+     "summary": "一座雪中浮空城堡微缩场景，附带 10 件可直接用于游戏的素材。",
+     "body": "我在 Blender 中制作了一座低多边形冬日浮空岛，包括城堡、桥、松树林和岩石，只使用一张调色板贴图上色。我把主要模型整理成 10 件游戏素材包（5,562 个三角面），导出为 FBX 和 GLB，并在 Unity 6 中测试。完整场景共 20,234 个三角面。已在 Gumroad 上架。",
+     "links": {
+      "https://ashpim.gumroad.com/l/WinterCastle": "下载！(Gumroad)"
      }
     }
    }
@@ -845,6 +904,14 @@
      "tag": "Personaje · Fan art",
      "summary": "Fan art estilo chibi de Frieren, de Frieren: Más allá del final del viaje.",
      "body": "Modelé y esculpí una Frieren chibi en Blender y rendericé una animación giratoria en Cycles. Fan art hecho para mi portafolio, no está a la venta. Frieren: Más allá del final del viaje fue creado por Kanehito Yamada y Tsukasa Abe.",
+     "links": {}
+    },
+    "zh": {
+     "media": {},
+     "title": "芙莉莲（同人作品）",
+     "tag": "角色 · 同人",
+     "summary": "《葬送的芙莉莲》中芙莉莲的 Q 版同人作品。",
+     "body": "我在 Blender 中建模并雕刻了 Q 版芙莉莲，使用 Cycles 渲染了 360° 旋转动画。本作品为作品集用途的同人创作，不对外销售。《葬送的芙莉莲》原作者为山田钟人和阿部司。",
      "links": {}
     }
    }
