@@ -23,7 +23,7 @@
    "id": "blender",
    "title": "Blender",
    "kicker": "3D · Modeling, lighting and rendering",
-   "intro": "My 3D scenes, characters and product renders.",
+   "intro": "My 3D scenes, characters and product renders.\n·  Gumroad: https://ashpim.gumroad.com/ \n·  Art Station: https://www.artstation.com/piomillsam1231 \n·  Sketchfab: https://sketchfab.com/PIM_Ash",
    "stages": [
     "Final render",
     "Wireframe",
@@ -117,7 +117,7 @@
     "es": {
      "title": "Blender",
      "kicker": "3D · Modelado, iluminación y render",
-     "intro": "Mis escenas, personajes y renders de productos en 3D.",
+     "intro": "Mis escenas, personajes y renders de productos en 3D.\n·  Gumroad: https://ashpim.gumroad.com/ \n·  Art Station: https://www.artstation.com/piomillsam1231 \n·  Sketchfab: https://sketchfab.com/PIM_Ash",
      "stages": [
       "Render final",
       "Wireframe",
@@ -127,7 +127,7 @@
     "zh": {
      "title": "Blender",
      "kicker": "3D · 建模、灯光与渲染",
-     "intro": "我的 3D 场景、角色与产品渲染。",
+     "intro": "我的 3D 场景、角色与产品渲染。\n·  Gumroad: https://ashpim.gumroad.com/ \n·  Art Station: https://www.artstation.com/piomillsam1231 \n·  Sketchfab: https://sketchfab.com/PIM_Ash",
      "stages": [
       "最终渲染",
       "线框",
@@ -467,7 +467,19 @@
    ],
    "award": "",
    "coverPos": "",
-   "process": false
+   "process": false,
+   "i18n": {
+    "es": {
+     "media": {},
+     "title": "Personajes del pan de patata",
+     "tag": "Personaje",
+     "summary": "Dos personajes que no sé si son patata o pan",
+     "body": "Modelé en Blender dos personajes estilizados de pan de papa, uno redondo y uno alargado, con bandanas, detalles de rebanadas y materiales suaves tipo plastilina. Renderizado en Cycles con una animación giratoria de 5 segundos. Aproximadamente 29,000 triángulos.",
+     "links": {
+      "https://ashpim.gumroad.com/l/Potato_Breads": "¡Descarga! (Gumroad)"
+     }
+    }
+   }
   },
   {
    "id": "pmy09xcxdor3j",
@@ -501,7 +513,17 @@
    ],
    "award": "",
    "coverPos": "",
-   "process": false
+   "process": false,
+   "i18n": {
+    "es": {
+     "media": {},
+     "title": "Stark (fan art)",
+     "tag": "Personaje · Fan art",
+     "summary": "Fan art estilo chibi de Stark, de Frieren: Más allá del final del viaje.",
+     "body": "Modelé y esculpí un Stark chibi en Blender y rendericé una animación giratoria en Cycles. Fan art hecho para mi portafolio, no está a la venta. Frieren: Más allá del final del viaje fue creado por Kanehito Yamada y Tsukasa Abe.",
+     "links": {}
+    }
+   }
   },
   {
    "id": "pmy09pj8mvkuu",
@@ -544,7 +566,19 @@
    ],
    "award": "",
    "coverPos": "",
-   "process": false
+   "process": false,
+   "i18n": {
+    "es": {
+     "media": {},
+     "title": "Isla tropical",
+     "tag": "Diorama · Kit para juegos",
+     "summary": "Una isla tropical llena de vegetación, con cabañas, palmeras y un suelo pintado a mano.",
+     "body": "Modelé en Blender una isla tropical low poly con 161 objetos, incluyendo 44 palmeras, cabañas con techo de paja, plantas y rocas con musgo, además de una textura de suelo pintada a mano. La rendericé en Cycles con una animación giratoria y la dividí en un kit de 5 piezas para videojuegos. Disponible en Gumroad.",
+     "links": {
+      "https://ashpim.gumroad.com/l/Tropical_Island": "¡Descarga! (Gumroad)"
+     }
+    }
+   }
   },
   {
    "id": "pmy09nkoc07w9",
@@ -599,7 +633,19 @@
    ],
    "award": "",
    "coverPos": "",
-   "process": false
+   "process": false,
+   "i18n": {
+    "es": {
+     "media": {},
+     "title": "Vecindario",
+     "tag": "Diorama · Kit para juegos",
+     "summary": "Un pequeño vecindario flotante con casas, carros y árboles.",
+     "body": "Construí en Blender una calle residencial low poly: cinco casas con techos naranjas, cuatro carros de colores, árboles, setos y rocas colgantes, organizados en colecciones. La rendericé en Cycles con una animación giratoria y la convertí en un kit de 8 piezas para videojuegos (FBX y GLB). Disponible en Gumroad.",
+     "links": {
+      "https://ashpim.gumroad.com/l/Neighborhood_LowPoly": "¡Descarga! (Gumroad)"
+     }
+    }
+   }
   },
   {
    "id": "pmy09kwwoc67x",
@@ -642,7 +688,19 @@
    ],
    "award": "",
    "coverPos": "",
-   "process": false
+   "process": false,
+   "i18n": {
+    "es": {
+     "media": {},
+     "title": "Arc Gate (Puerta de piedra)",
+     "tag": "Diorama · Kit para juegos",
+     "summary": "Una isla flotante con un gran arco de piedra, un bote y raíces colgantes.",
+     "body": "Una isla flotante con un gran arco de piedra, un bote y raíces colgantes.\nDescripción: Modelé en Blender una isla flotante low poly con un arco de piedra, un bote, árboles, arbustos y un círculo brillante, todo coloreado con una sola paleta de 512 px. La rendericé en Cycles con una animación giratoria y la dividí en un kit de 8 piezas para videojuegos (FBX y GLB). Diorama: 16,810 triángulos. Disponible en Gumroad.",
+     "links": {
+      "https://ashpim.gumroad.com/l/ArcGate": "¡Descarga! (Gumroad)"
+     }
+    }
+   }
   },
   {
    "id": "pmy09iezn5wax",
@@ -685,7 +743,19 @@
    ],
    "award": "",
    "coverPos": "",
-   "process": false
+   "process": false,
+   "i18n": {
+    "es": {
+     "media": {},
+     "title": "Castillo de invierno",
+     "tag": "Diorama · Kit para juegos",
+     "summary": "Un castillo nevado sobre una isla flotante, más un kit de 10 piezas listo para videojuegos.",
+     "body": "Modelé en Blender una isla invernal low poly con un castillo, un puente, un bosque de pinos y rocas, usando una sola textura de paleta de colores. Convertí las piezas principales en un kit de 10 piezas para videojuegos (5,562 triángulos), lo exporté en FBX y GLB y lo probé en Unity 6. El diorama completo tiene 20,234 triángulos. Disponible en Gumroad.",
+     "links": {
+      "https://ashpim.gumroad.com/l/WinterCastle": "¡Descarga! (Gumroad)"
+     }
+    }
+   }
   },
   {
    "id": "pmxyxvsyqjcg8",
@@ -767,7 +837,17 @@
    ],
    "award": "",
    "coverPos": "",
-   "process": false
+   "process": false,
+   "i18n": {
+    "es": {
+     "media": {},
+     "title": "Frieren (fan art)",
+     "tag": "Personaje · Fan art",
+     "summary": "Fan art estilo chibi de Frieren, de Frieren: Más allá del final del viaje.",
+     "body": "Modelé y esculpí una Frieren chibi en Blender y rendericé una animación giratoria en Cycles. Fan art hecho para mi portafolio, no está a la venta. Frieren: Más allá del final del viaje fue creado por Kanehito Yamada y Tsukasa Abe.",
+     "links": {}
+    }
+   }
   },
   {
    "id": "p1",
