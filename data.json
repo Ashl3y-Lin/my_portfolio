@@ -427,6 +427,22 @@
    "process": false
   },
   {
+   "id": "pmy0dofswzvva",
+   "section": "blender",
+   "title": "Three Cool Sausage Characters (With Rigging in Blender)",
+   "tag": "Character · Rigging · Animation",
+   "year": "2026",
+   "summary": "Three sausage characters rigged and animated in a 36-second vertical video.",
+   "body": "Rigged in Blender, each with its own armature (9 to 16 bones: spine, arms, hands, legs and head, plus extra bones for hair, headband and jacket). Animated a 36-second vertical (9:16) video with camera movement and rendered it in Cycles.",
+   "link": "",
+   "media": [],
+   "group": "3d",
+   "links": [],
+   "award": "",
+   "coverPos": "",
+   "process": false
+  },
+  {
    "id": "pmy0a9tcdpkm8",
    "section": "blender",
    "title": "Potato Breads Character",
