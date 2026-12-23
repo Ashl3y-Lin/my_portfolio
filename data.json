@@ -433,7 +433,7 @@
    "tag": "Character",
    "year": "2026",
    "summary": "Two Potato breads, dont' know if they are potato or bread",
-   "body": "",
+   "body": "Modeled two stylized potato bread characters in Blender, a round one and a long one, with headbands, slice details and soft clay-like materials. Rendered in Cycles with a 5-second turntable. About 29,000 triangles.",
    "link": "",
    "media": [
     {
@@ -450,7 +450,21 @@
     }
    ],
    "group": "3d",
-   "links": [],
+   "links": [
+    {
+     "label": "Download from Gumroad",
+     "url": "https://ashpim.gumroad.com/l/Potato_Breads",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/vzEZXa"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pQRFE"
+    }
+   ],
    "award": "",
    "coverPos": "",
    "process": false
@@ -1173,72 +1187,6 @@
      "tag": "角色",
      "summary": "一根圆滚滚、大眼睛、脸颊泛红的胡萝卜。",
      "body": "在 Blender 中建模并渲染的可爱胡萝卜角色，有着闪亮的大眼睛、彩绘条纹和叶子头顶。"
-    }
-   }
-  },
-  {
-   "id": "b7",
-   "section": "blender",
-   "group": "3d",
-   "title": "Axe Kid",
-   "year": "",
-   "tag": "Character",
-   "summary": "A chibi warrior with wild orange hair and a double-bladed axe.",
-   "body": "Chibi character modeled and rendered in Blender, sitting on a sculpted rock base with a gold-trimmed axe.",
-   "link": "",
-   "links": [],
-   "media": [
-    {
-     "id": "images/axe-kid.jpg",
-     "kind": "image",
-     "stage": "Final render"
-    }
-   ],
-   "i18n": {
-    "es": {
-     "title": "Niño del Hacha",
-     "tag": "Personaje",
-     "summary": "Un guerrero chibi de pelo naranja alborotado y un hacha de doble filo.",
-     "body": "Personaje chibi modelado y renderizado en Blender, sentado sobre una base de roca esculpida con un hacha de detalles dorados."
-    },
-    "zh": {
-     "title": "斧头小子",
-     "tag": "角色",
-     "summary": "一个橙色乱发、手持双刃斧的 Q 版战士。",
-     "body": "在 Blender 中建模并渲染的 Q 版角色，坐在雕刻的岩石底座上，手握镶金边的斧头。"
-    }
-   }
-  },
-  {
-   "id": "b8",
-   "section": "blender",
-   "group": "3d",
-   "title": "Elf Mage",
-   "year": "",
-   "tag": "Character",
-   "summary": "A chibi elf with a crescent-moon staff, sitting on a bench in a flower meadow.",
-   "body": "Chibi character modeled and rendered in Blender, with a white and gold outfit, a crescent staff and a grassy base with flowers.",
-   "link": "",
-   "links": [],
-   "media": [
-    {
-     "id": "images/elf-mage.jpg",
-     "kind": "image",
-     "stage": "Final render"
-    }
-   ],
-   "i18n": {
-    "es": {
-     "title": "Mago Elfo",
-     "tag": "Personaje",
-     "summary": "Un elfo chibi con un báculo de luna creciente, sentado en una banca en un prado de flores.",
-     "body": "Personaje chibi modelado y renderizado en Blender, con traje blanco y dorado, un báculo de luna creciente y una base de césped con flores."
-    },
-    "zh": {
-     "title": "精灵法师",
-     "tag": "角色",
-     "summary": "一个手持新月法杖的 Q 版精灵，坐在花丛草地的长椅上。",
-     "body": "在 Blender 中建模并渲染的 Q 版角色，身穿白金色服装，手持新月法杖，底座是开满鲜花的草地。"
     }
    }
   },
