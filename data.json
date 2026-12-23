@@ -369,6 +369,224 @@
  ],
  "projects": [
   {
+   "id": "pmy09pj8mvkuu",
+   "section": "blender",
+   "title": "Tropical Island",
+   "tag": "Diorama · Game kit",
+   "year": "2026",
+   "summary": "A lush tropical island with huts, palm trees and a hand-painted ground.",
+   "body": "Modeled a dense low poly tropical island in Blender with 161 objects, including 44 palm trees, thatched huts, plants and mossy rocks, plus a hand-painted ground texture. Rendered in Cycles with a turntable and split into a 5-piece game kit. Released on Gumroad.",
+   "link": "",
+   "media": [
+    {
+     "id": "images/tropical-island-ug5pk.gif",
+     "kind": "image",
+     "name": "Tropical_Island.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/render-1-oieix.png",
+     "kind": "image",
+     "name": "Render 1.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "lowpoly",
+   "links": [
+    {
+     "label": "Download it (from Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/Tropical_Island",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/NrbbJJ"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pRELA"
+    }
+   ],
+   "award": "",
+   "coverPos": "",
+   "process": false
+  },
+  {
+   "id": "pmy09nkoc07w9",
+   "section": "blender",
+   "title": "Neighborhood",
+   "tag": "Diorama · Game kit",
+   "year": "2026",
+   "summary": "A tiny floating neighborhood with houses, cars and trees.",
+   "body": "Built a low poly suburban street in Blender: five orange-roofed houses, four colorful cars, trees, hedges and hanging rocks, organized in collections. Rendered in Cycles with a turntable and turned into an 8-piece game kit (FBX and GLB). Released on Gumroad.",
+   "link": "",
+   "media": [
+    {
+     "id": "images/neighborhood-diorama-muebj.gif",
+     "kind": "image",
+     "name": "Neighborhood_Diorama.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/neighborhood-render-j8tzh.png",
+     "kind": "image",
+     "name": "Neighborhood_Render.png",
+     "stage": "Process"
+    },
+    {
+     "id": "images/neighborhood-render4-ts2qy.png",
+     "kind": "image",
+     "name": "Neighborhood_Render4.png",
+     "stage": "Process"
+    },
+    {
+     "id": "images/neighborhood-render5-2twmi.png",
+     "kind": "image",
+     "name": "Neighborhood_Render5.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "lowpoly",
+   "links": [
+    {
+     "label": "Download it! (from Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/Neighborhood_LowPoly",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/ayLLBJ"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pREJW"
+    }
+   ],
+   "award": "",
+   "coverPos": "",
+   "process": false
+  },
+  {
+   "id": "pmy09kwwoc67x",
+   "section": "blender",
+   "title": "Arc Gate",
+   "tag": "Diorama · Game kit",
+   "year": "2026",
+   "summary": "A floating island with a giant stone arch, boat and hanging roots.",
+   "body": "Modeled a low poly floating island in Blender with a stone arch, a boat, trees, bushes and a glowing circle, all colored from a single 512 px palette. Rendered in Cycles with a turntable, and split into an 8-piece game kit (FBX and GLB). Diorama: 16,810 triangles. Released on Gumroad.",
+   "link": "",
+   "media": [
+    {
+     "id": "images/arc-gate-ui3ux.gif",
+     "kind": "image",
+     "name": "Arc_Gate.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/render2-3rk39.png",
+     "kind": "image",
+     "name": "Render2.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "lowpoly",
+   "links": [
+    {
+     "label": "Download it (Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/ArcGate",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/mOWWl8"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pREJq"
+    }
+   ],
+   "award": "",
+   "coverPos": "",
+   "process": false
+  },
+  {
+   "id": "pmy09iezn5wax",
+   "section": "blender",
+   "title": "Winter Castle",
+   "tag": "Diorama · Game kit",
+   "year": "2026",
+   "summary": "A snowy floating castle diorama plus a 10-piece game-ready kit.",
+   "body": "Modeled a low poly winter island with a castle, bridge, pine forest and rocks in Blender, using one color palette texture. I turned the main pieces into a 10-piece game kit (5,562 triangles), exported to FBX and GLB, and tested it in Unity 6. The full diorama is 20,234 triangles. Released on Gumroad.",
+   "link": "",
+   "media": [
+    {
+     "id": "images/wintercastle-turntable-ma41v.gif",
+     "kind": "image",
+     "name": "WinterCastle_Turntable.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/wintercastle-render2-x2bi4.png",
+     "kind": "image",
+     "name": "WinterCastle_Render2.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "lowpoly",
+   "links": [
+    {
+     "label": "Download it (Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/WinterCastle",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://piomillsam1231.artstation.com/projects/JwDorv"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pRwFF"
+    }
+   ],
+   "award": "",
+   "coverPos": "",
+   "process": false
+  },
+  {
+   "id": "pmy09efdth2t6",
+   "section": "blender",
+   "title": "Frieren (Fan art)",
+   "tag": "Character · Fan art",
+   "year": "2026",
+   "summary": "Chibi-style fan art of Frieren from Frieren: Beyond Journey's End.",
+   "body": "Modeled and sculpted a chibi Frieren in Blender and rendered a turntable in Cycles. Fan art made for my portfolio, not for sale. Frieren: Beyond Journey's End is created by Kanehito Yamada and Tsukasa Abe.",
+   "link": "",
+   "media": [
+    {
+     "id": "images/frieren-turntable-1btxy.gif",
+     "kind": "image",
+     "name": "Frieren Turntable.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/render-4yto5.png",
+     "kind": "image",
+     "name": "Render.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "3d",
+   "links": [
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/ndW244"
+    }
+   ],
+   "award": "",
+   "coverPos": "",
+   "process": false
+  },
+  {
    "id": "pmxyxvsyqjcg8",
    "section": "advertising",
    "title": "Publicidad de Electrolit",
