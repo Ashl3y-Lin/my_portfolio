@@ -1363,12 +1363,44 @@
    "summary": "A tiny armored knight with glowing eyes, a spear and a shield.",
    "body": "Chibi knight modeled and rendered in Blender, in grayscale armor with a cape, a spear with a banner and a small blue flag on the helmet.",
    "link": "",
-   "links": [],
+   "links": [
+    {
+     "label": "Download for free (Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/Black_Knight_Character",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/vz4Z5Y"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pRFJQ"
+    }
+   ],
    "media": [
+    {
+     "id": "images/black-knight-t296h.gif",
+     "kind": "image",
+     "name": "Black_Knight.gif",
+     "stage": "Process"
+    },
     {
      "id": "images/little-knight.jpg",
      "kind": "image",
      "stage": "Final render"
+    },
+    {
+     "id": "images/knight-render-4m3p0.png",
+     "kind": "image",
+     "name": "Knight_Render.png",
+     "stage": "Process"
+    },
+    {
+     "id": "images/render-35el8.png",
+     "kind": "image",
+     "name": "Render.png",
+     "stage": "Process"
     }
    ],
    "i18n": {
@@ -1384,7 +1416,11 @@
      "summary": "一个身披盔甲、眼睛发光、手持长矛和盾牌的小骑士。",
      "body": "在 Blender 中建模并渲染的 Q 版骑士，身穿灰色盔甲和斗篷，长矛上挂着旗帜，头盔上插着一面蓝色小旗。"
     }
-   }
+   },
+   "coverId": "",
+   "award": "",
+   "coverPos": "",
+   "process": false
   },
   {
    "id": "b10",
