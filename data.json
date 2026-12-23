@@ -369,6 +369,93 @@
  ],
  "projects": [
   {
+   "id": "b1",
+   "section": "blender",
+   "title": "Antlered Mage",
+   "year": "",
+   "tag": "Character",
+   "summary": "A stylized antlered character with a staff, standing on a glowing summoning circle.",
+   "body": "Character modeled and rendered in Blender: a masked figure with large antlers, a flowing coral cloak, a staff with a red ribbon and a magic circle on the ground.",
+   "link": "",
+   "links": [
+    {
+     "label": "Download it! (from Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/DeerCharacter_by_PIM_ASH",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/AoQARm"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pQGCq"
+    }
+   ],
+   "media": [
+    {
+     "id": "images/turnable-render-njjk6.gif",
+     "kind": "image",
+     "name": "Turnable_Render.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/deercharacter-render-w47em.png",
+     "kind": "image",
+     "name": "DeerCharacter_Render.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "3d",
+   "i18n": {
+    "es": {
+     "title": "Maga con Astas",
+     "tag": "Personaje",
+     "summary": "Un personaje estilizado con astas y un báculo, de pie sobre un círculo mágico luminoso.",
+     "body": "Personaje modelado y renderizado en Blender: una figura enmascarada con grandes astas, una capa coral ondeante, un báculo con un listón rojo y un círculo mágico en el suelo."
+    },
+    "zh": {
+     "title": "鹿角法师",
+     "tag": "角色",
+     "summary": "一个手持法杖、站在发光召唤阵上的风格化鹿角角色。",
+     "body": "在 Blender 中建模并渲染的角色：戴着面具、长着巨大鹿角的身影，飘动的珊瑚色斗篷，系着红色丝带的法杖，以及地面上的魔法阵。"
+    }
+   },
+   "coverId": "",
+   "award": "",
+   "coverPos": "",
+   "process": false
+  },
+  {
+   "id": "pmy0a9tcdpkm8",
+   "section": "blender",
+   "title": "Potato Breads Character",
+   "tag": "Character",
+   "year": "2026",
+   "summary": "Two Potato breads, dont' know if they are potato or bread",
+   "body": "",
+   "link": "",
+   "media": [
+    {
+     "id": "images/potato-breads-turntable-t5p1t.gif",
+     "kind": "image",
+     "name": "Potato_Breads_Turntable.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/potato-bread-render-zjylf.png",
+     "kind": "image",
+     "name": "Potato_Bread_Render.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "3d",
+   "links": [],
+   "award": "",
+   "coverPos": "",
+   "process": false
+  },
+  {
    "id": "pmy09xcxdor3j",
    "section": "blender",
    "title": "Stark from Frieren (Fan art)",
@@ -587,40 +674,6 @@
    "process": false
   },
   {
-   "id": "pmy09efdth2t6",
-   "section": "blender",
-   "title": "Frieren (Fan art)",
-   "tag": "Character · Fan art",
-   "year": "2026",
-   "summary": "Chibi-style fan art of Frieren from Frieren: Beyond Journey's End.",
-   "body": "Modeled and sculpted a chibi Frieren in Blender and rendered a turntable in Cycles. Fan art made for my portfolio, not for sale. Frieren: Beyond Journey's End is created by Kanehito Yamada and Tsukasa Abe.",
-   "link": "",
-   "media": [
-    {
-     "id": "images/frieren-turntable-1btxy.gif",
-     "kind": "image",
-     "name": "Frieren Turntable.gif",
-     "stage": "Process"
-    },
-    {
-     "id": "images/render-4yto5.png",
-     "kind": "image",
-     "name": "Render.png",
-     "stage": "Process"
-    }
-   ],
-   "group": "3d",
-   "links": [
-    {
-     "label": "ArtStation",
-     "url": "https://www.artstation.com/artwork/ndW244"
-    }
-   ],
-   "award": "",
-   "coverPos": "",
-   "process": false
-  },
-  {
    "id": "pmxyxvsyqjcg8",
    "section": "advertising",
    "title": "Publicidad de Electrolit",
@@ -669,86 +722,38 @@
    "process": false
   },
   {
-   "id": "pmw9sjrkkta5o",
+   "id": "pmy09efdth2t6",
    "section": "blender",
-   "title": "Canyon Camp",
-   "tag": "Scene · Low poly · Free download",
+   "title": "Frieren (Fan art)",
+   "tag": "Character · Fan art",
    "year": "2026",
-   "summary": "A floating desert canyon with a small camp. Modeled low poly with flat shading.",
-   "body": "Triangles: 19,224\nVertices:  11,742\nObjects:   71 (68 meshes, 1 light, 1 camera, 1 turntable pivot)\nMade in:   Blender 4.3 (opens in Blender 4.3 or newer)\nRender:    Cycles",
+   "summary": "Chibi-style fan art of Frieren from Frieren: Beyond Journey's End.",
+   "body": "Modeled and sculpted a chibi Frieren in Blender and rendered a turntable in Cycles. Fan art made for my portfolio, not for sale. Frieren: Beyond Journey's End is created by Kanehito Yamada and Tsukasa Abe.",
    "link": "",
    "media": [
     {
-     "id": "images/canyon-camp-turnable-oqh6w.gif",
+     "id": "images/frieren-turntable-1btxy.gif",
      "kind": "image",
-     "name": "Canyon_Camp_Turnable.gif",
-     "stage": "Process",
-     "caption": "Canyon_gif"
+     "name": "Frieren Turntable.gif",
+     "stage": "Process"
     },
     {
-     "id": "images/render-canyon-camp-beauty3-8qc8r.png",
+     "id": "images/render-4yto5.png",
      "kind": "image",
-     "name": "Render_Canyon Camp_Beauty3.png",
-     "stage": "Process",
-     "caption": "Canyon_Zoomed in"
-    },
-    {
-     "id": "images/render-canyon-camp-beauty2-q6tfp.png",
-     "kind": "image",
-     "name": "Render_Canyon Camp_Beauty2.png",
-     "stage": "Process",
-     "caption": "Canyon_side"
-    },
-    {
-     "id": "images/render-canyon-camp-clay-5bthu.png",
-     "kind": "image",
-     "name": "Render_Canyon Camp_Clay.png",
+     "name": "Render.png",
      "stage": "Process"
     }
    ],
-   "group": "lowpoly",
+   "group": "3d",
    "links": [
     {
-     "label": "Download the files folder in Gumroad",
-     "url": "https://ashpim.gumroad.com/l/Canyon_Camp_PIM_Ash",
-     "big": true
-    },
-    {
      "label": "ArtStation",
-     "url": "https://www.artstation.com/artwork/31bem2"
-    },
-    {
-     "label": "Sketchfab",
-     "url": "https://skfb.ly/pQnV7"
+     "url": "https://www.artstation.com/artwork/ndW244"
     }
    ],
-   "award": "Diorama",
+   "award": "",
    "coverPos": "",
-   "process": false,
-   "i18n": {
-    "es": {
-     "media": {},
-     "tag": "Escena · Low poly · Descarga gratis",
-     "links": {
-      "https://ashpim.gumroad.com/l/Canyon_Camp_PIM_Ash": "Descarga en Gumroad"
-     },
-     "summary": "Un cañón desértico flotante con un pequeño campamento. Modelado en low poly con sombreado plano.",
-     "body": "Triángulos: 19,224\nVértices:   11,742\nObjetos:    71 (68 mallas, 1 luz, 1 cámara, 1 pivote de giro)\nHecho en:   Blender 4.3 (se abre en Blender 4.3 o posterior)\nRender:     Cycles",
-     "award": "Diorama",
-     "title": "Campamento del Cañón"
-    },
-    "zh": {
-     "media": {},
-     "title": "峡谷营地 (Xiágǔ Yíngdì)",
-     "tag": "场景 · 低多边形 · 免费下载",
-     "summary": "一座漂浮的沙漠峡谷，里面有一个小营地 。采用低多边形（Low Poly）风格与平面着色建模。",
-     "body": "三角面：19,224\n顶点：  11,742\n物体：  71（68 个网格、1 盏灯光、1 台摄像机、1 个转台轴心）\n制作软件：Blender 4.3（可在 Blender 4.3 或更新版本中打开）\n渲染器：  Cycles",
-     "award": "场景模型（Diorama）",
-     "links": {
-      "https://ashpim.gumroad.com/l/Canyon_Camp_PIM_Ash": "在 Gumroad 下载"
-     }
-    }
-   }
+   "process": false
   },
   {
    "id": "p1",
@@ -924,62 +929,86 @@
    }
   },
   {
-   "id": "b1",
+   "id": "pmw9sjrkkta5o",
    "section": "blender",
-   "title": "Antlered Mage",
-   "year": "",
-   "tag": "Character",
-   "summary": "A stylized antlered character with a staff, standing on a glowing summoning circle.",
-   "body": "Character modeled and rendered in Blender: a masked figure with large antlers, a flowing coral cloak, a staff with a red ribbon and a magic circle on the ground.",
+   "title": "Canyon Camp",
+   "tag": "Scene · Low poly · Free download",
+   "year": "2026",
+   "summary": "A floating desert canyon with a small camp. Modeled low poly with flat shading.",
+   "body": "Triangles: 19,224\nVertices:  11,742\nObjects:   71 (68 meshes, 1 light, 1 camera, 1 turntable pivot)\nMade in:   Blender 4.3 (opens in Blender 4.3 or newer)\nRender:    Cycles",
    "link": "",
+   "media": [
+    {
+     "id": "images/canyon-camp-turnable-oqh6w.gif",
+     "kind": "image",
+     "name": "Canyon_Camp_Turnable.gif",
+     "stage": "Process",
+     "caption": "Canyon_gif"
+    },
+    {
+     "id": "images/render-canyon-camp-beauty3-8qc8r.png",
+     "kind": "image",
+     "name": "Render_Canyon Camp_Beauty3.png",
+     "stage": "Process",
+     "caption": "Canyon_Zoomed in"
+    },
+    {
+     "id": "images/render-canyon-camp-beauty2-q6tfp.png",
+     "kind": "image",
+     "name": "Render_Canyon Camp_Beauty2.png",
+     "stage": "Process",
+     "caption": "Canyon_side"
+    },
+    {
+     "id": "images/render-canyon-camp-clay-5bthu.png",
+     "kind": "image",
+     "name": "Render_Canyon Camp_Clay.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "lowpoly",
    "links": [
     {
-     "label": "Download it! (from Gumroad)",
-     "url": "https://ashpim.gumroad.com/l/DeerCharacter_by_PIM_ASH",
+     "label": "Download the files folder in Gumroad",
+     "url": "https://ashpim.gumroad.com/l/Canyon_Camp_PIM_Ash",
      "big": true
     },
     {
      "label": "ArtStation",
-     "url": "https://www.artstation.com/artwork/AoQARm"
+     "url": "https://www.artstation.com/artwork/31bem2"
     },
     {
      "label": "Sketchfab",
-     "url": "https://skfb.ly/pQGCq"
+     "url": "https://skfb.ly/pQnV7"
     }
    ],
-   "media": [
-    {
-     "id": "images/turnable-render-njjk6.gif",
-     "kind": "image",
-     "name": "Turnable_Render.gif",
-     "stage": "Process"
-    },
-    {
-     "id": "images/deercharacter-render-w47em.png",
-     "kind": "image",
-     "name": "DeerCharacter_Render.png",
-     "stage": "Process"
-    }
-   ],
-   "group": "3d",
+   "award": "Diorama",
+   "coverPos": "",
+   "process": false,
    "i18n": {
     "es": {
-     "title": "Maga con Astas",
-     "tag": "Personaje",
-     "summary": "Un personaje estilizado con astas y un báculo, de pie sobre un círculo mágico luminoso.",
-     "body": "Personaje modelado y renderizado en Blender: una figura enmascarada con grandes astas, una capa coral ondeante, un báculo con un listón rojo y un círculo mágico en el suelo."
+     "media": {},
+     "tag": "Escena · Low poly · Descarga gratis",
+     "links": {
+      "https://ashpim.gumroad.com/l/Canyon_Camp_PIM_Ash": "Descarga en Gumroad"
+     },
+     "summary": "Un cañón desértico flotante con un pequeño campamento. Modelado en low poly con sombreado plano.",
+     "body": "Triángulos: 19,224\nVértices:   11,742\nObjetos:    71 (68 mallas, 1 luz, 1 cámara, 1 pivote de giro)\nHecho en:   Blender 4.3 (se abre en Blender 4.3 o posterior)\nRender:     Cycles",
+     "award": "Diorama",
+     "title": "Campamento del Cañón"
     },
     "zh": {
-     "title": "鹿角法师",
-     "tag": "角色",
-     "summary": "一个手持法杖、站在发光召唤阵上的风格化鹿角角色。",
-     "body": "在 Blender 中建模并渲染的角色：戴着面具、长着巨大鹿角的身影，飘动的珊瑚色斗篷，系着红色丝带的法杖，以及地面上的魔法阵。"
+     "media": {},
+     "title": "峡谷营地 (Xiágǔ Yíngdì)",
+     "tag": "场景 · 低多边形 · 免费下载",
+     "summary": "一座漂浮的沙漠峡谷，里面有一个小营地 。采用低多边形（Low Poly）风格与平面着色建模。",
+     "body": "三角面：19,224\n顶点：  11,742\n物体：  71（68 个网格、1 盏灯光、1 台摄像机、1 个转台轴心）\n制作软件：Blender 4.3（可在 Blender 4.3 或更新版本中打开）\n渲染器：  Cycles",
+     "award": "场景模型（Diorama）",
+     "links": {
+      "https://ashpim.gumroad.com/l/Canyon_Camp_PIM_Ash": "在 Gumroad 下载"
+     }
     }
-   },
-   "coverId": "",
-   "award": "",
-   "coverPos": "",
-   "process": false
+   }
   },
   {
    "id": "b2",
