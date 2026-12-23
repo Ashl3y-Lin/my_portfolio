@@ -369,6 +369,40 @@
  ],
  "projects": [
   {
+   "id": "pmy09xcxdor3j",
+   "section": "blender",
+   "title": "Stark from Frieren (Fan art)",
+   "tag": "Character · Fan art",
+   "year": "2026",
+   "summary": "Chibi-style fan art of Stark from Frieren: Beyond Journey's End.",
+   "body": "Modeled and sculpted a chibi Stark in Blender and rendered a turntable in Cycles. Fan art made for my portfolio, not for sale. Frieren: Beyond Journey's End is created by Kanehito Yamada and Tsukasa Abe.",
+   "link": "",
+   "media": [
+    {
+     "id": "images/stark-frieren-turntable-m4osr.gif",
+     "kind": "image",
+     "name": "Stark Frieren Turntable.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/stark2-fb10p.png",
+     "kind": "image",
+     "name": "Stark2.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "3d",
+   "links": [
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/ndW244"
+    }
+   ],
+   "award": "",
+   "coverPos": "",
+   "process": false
+  },
+  {
    "id": "pmy09pj8mvkuu",
    "section": "blender",
    "title": "Tropical Island",
@@ -898,12 +932,33 @@
    "summary": "A stylized antlered character with a staff, standing on a glowing summoning circle.",
    "body": "Character modeled and rendered in Blender: a masked figure with large antlers, a flowing coral cloak, a staff with a red ribbon and a magic circle on the ground.",
    "link": "",
-   "links": [],
+   "links": [
+    {
+     "label": "Download it! (from Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/DeerCharacter_by_PIM_ASH",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/AoQARm"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pQGCq"
+    }
+   ],
    "media": [
     {
-     "id": "images/antlered-mage.jpg",
+     "id": "images/turnable-render-njjk6.gif",
      "kind": "image",
-     "stage": "Final render"
+     "name": "Turnable_Render.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/deercharacter-render-w47em.png",
+     "kind": "image",
+     "name": "DeerCharacter_Render.png",
+     "stage": "Process"
     }
    ],
    "group": "3d",
@@ -920,7 +975,11 @@
      "summary": "一个手持法杖、站在发光召唤阵上的风格化鹿角角色。",
      "body": "在 Blender 中建模并渲染的角色：戴着面具、长着巨大鹿角的身影，飘动的珊瑚色斗篷，系着红色丝带的法杖，以及地面上的魔法阵。"
     }
-   }
+   },
+   "coverId": "",
+   "award": "",
+   "coverPos": "",
+   "process": false
   },
   {
    "id": "b2",
