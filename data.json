@@ -560,7 +560,7 @@
   },
   {
    "id": "pmy0dofswzvva",
-   "section": "blender",
+   "section": "animation",
    "title": "Three Cool Sausage Characters (With Rigging in Blender)",
    "tag": "Character · Rigging · Animation",
    "year": "2026",
@@ -568,7 +568,7 @@
    "body": "Rigged in Blender, each with its own armature (9 to 16 bones: spine, arms, hands, legs and head, plus extra bones for hair, headband and jacket). Animated a 36-second vertical (9:16) video with camera movement and rendered it in Cycles.",
    "link": "",
    "media": [],
-   "group": "3d",
+   "group": "",
    "links": [],
    "award": "",
    "coverPos": "",
@@ -2226,6 +2226,10 @@
     {
      "label": "Video: my journey building the website",
      "url": "https://youtu.be/xHw7wPLTmTk"
+    },
+    {
+     "label": "Robotics Journey 2022-2026",
+     "url": "https://ashl3y-lin.github.io/Robotics_Journey_Since2022/"
     }
    ],
    "media": [
@@ -2273,7 +2277,10 @@
       "https://youtu.be/xHw7wPLTmTk": "视频：我搭建网站的历程"
      }
     }
-   }
+   },
+   "coverPos": "",
+   "process": false,
+   "group": ""
   },
   {
    "id": "p2",
