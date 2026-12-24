@@ -369,6 +369,138 @@
  ],
  "projects": [
   {
+   "id": "pmy0wev2ymonb",
+   "section": "blender",
+   "title": "Baozi – Steamed Bun 3D",
+   "tag": "Character · Animation",
+   "year": "2026",
+   "summary": "A steamed bun character popping out of a bamboo steamer.",
+   "body": "Rebuilt my baozi character in Blender without Grease Pencil: the eyes, mouth and teeth are modeled as real 3D geometry, with simple materials and soft sky lighting, rendered in Cycles. It keeps the 60-frame seamless loop where the lid flies off and the bun jumps out with a spin, and it can be exported to other 3D software.",
+   "link": "",
+   "media": [
+    {
+     "id": "images/baozi-no-lineart-0qlzq.gif",
+     "kind": "image",
+     "name": "Baozi_No_LineArt.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/3d-render-12a5j.png",
+     "kind": "image",
+     "name": "3D_Render.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "3d",
+   "links": [
+    {
+     "label": "Download! (Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/Baozi_Steamed_Bun_Character",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/ayLaWX"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pRGoJ"
+    }
+   ],
+   "award": "",
+   "coverPos": "",
+   "process": false,
+   "i18n": {
+    "zh": {
+     "media": {},
+     "title": "包子（3D 版）",
+     "tag": "角色 · 动画",
+     "summary": "表情完全用 3D 建模、搭配柔和光照的包子角色。",
+     "body": "我在 Blender 中不使用蜡笔（Grease Pencil）重新制作了包子角色：眼睛、嘴巴和牙齿都用真实的 3D 模型制作，搭配简洁材质和柔和的天空光照，用 Cycles 渲染。保留了 60 帧无缝循环动画：蒸笼盖飞起，包子旋转着跳出来，并且可以导出到其他 3D 软件。",
+     "links": {
+      "https://ashpim.gumroad.com/l/Baozi_Steamed_Bun_Character": "下载！（Gumroad）",
+      "https://www.artstation.com/artwork/ayLaWX": "ArtStation",
+      "https://skfb.ly/pRGoJ": "Sketchfab"
+     }
+    },
+    "es": {
+     "media": {},
+     "title": "Baozi (versión 3D)",
+     "tag": "Personaje · Animación",
+     "summary": "El personaje baozi con la cara totalmente modelada en 3D e iluminación suave.",
+     "body": "Rehíce mi personaje baozi en Blender sin Grease Pencil: los ojos, la boca y los dientes están modelados en 3D, con materiales simples e iluminación suave de cielo, renderizado en Cycles. Mantiene el bucle perfecto de 60 cuadros donde la tapa sale volando y el pan salta girando, y se puede exportar a otros programas 3D.",
+     "links": {
+      "https://ashpim.gumroad.com/l/Baozi_Steamed_Bun_Character": "Descarga (Gumroad)"
+     }
+    }
+   }
+  },
+  {
+   "id": "pmy0wbnbruryq",
+   "section": "blender",
+   "title": "Baozi –  Steamed Bun Character",
+   "tag": "Character · Animation",
+   "year": "2026",
+   "summary": "A steamed bun character popping out of a bamboo steamer.",
+   "body": "Created a toon baozi character in Blender with hand-painted textures, Grease Pencil Line Art outlines and a drawn face. Animated a 60-frame seamless loop where the lid flies off and the bun jumps out with a spin. The steamer is built with Geometry Nodes. Rendered in EEVEE and released on Gumroad.",
+   "link": "",
+   "media": [
+    {
+     "id": "images/animation-baozi-1ej3n.gif",
+     "kind": "image",
+     "name": "Animation_Baozi.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/baozi-render-nthi9.png",
+     "kind": "image",
+     "name": "Baozi Render.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "2d",
+   "links": [
+    {
+     "label": "Download! (Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/Baozi_Steamed_Bun_Character",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/ayLaWX"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pRGoJ"
+    }
+   ],
+   "award": "",
+   "coverPos": "",
+   "process": false,
+   "i18n": {
+    "es": {
+     "media": {},
+     "title": "Baozi – Personaje de bollo al vapor",
+     "tag": "Personaje · Animación",
+     "summary": "Un personaje de pan al vapor que salta de una vaporera de bambú.",
+     "body": "reé en Blender un personaje baozi estilo caricatura con texturas pintadas a mano, contornos de Grease Pencil Line Art y una cara dibujada. Animé un bucle perfecto de 60 cuadros donde la tapa sale volando y el pan salta girando. La vaporera está hecha con Geometry Nodes. Renderizado en EEVEE y disponible en Gumroad.",
+     "links": {
+      "https://ashpim.gumroad.com/l/Baozi_Steamed_Bun_Character": "Descarga en Gumroad"
+     }
+    },
+    "zh": {
+     "media": {},
+     "title": "包子",
+     "tag": "角色 · 动画",
+     "summary": "个从竹蒸笼里蹦出来的包子角色。",
+     "body": "我在 Blender 中制作了一个卡通包子角色，使用手绘贴图、蜡笔（Grease Pencil）线稿描边和手绘表情。制作了 60 帧无缝循环动画：蒸笼盖飞起，包子旋转着跳出来。蒸笼使用几何节点制作。使用 EEVEE 渲染，已在 Gumroad 上架。",
+     "links": {
+      "https://ashpim.gumroad.com/l/Baozi_Steamed_Bun_Character": "免费下载！（Gumroad）"
+     }
+    }
+   }
+  },
+  {
    "id": "b1",
    "section": "blender",
    "title": "Antlered Mage",
@@ -1439,15 +1571,15 @@
      "stage": "Process"
     },
     {
-     "id": "images/little-knight.jpg",
-     "kind": "image",
-     "stage": "Final render"
-    },
-    {
      "id": "images/knight-render-4m3p0.png",
      "kind": "image",
      "name": "Knight_Render.png",
      "stage": "Process"
+    },
+    {
+     "id": "images/little-knight.jpg",
+     "kind": "image",
+     "stage": "Final render"
     },
     {
      "id": "images/render-35el8.png",
@@ -1548,31 +1680,69 @@
    "title": "Koi Yin-Yang",
    "year": "",
    "tag": "Illustration",
-   "summary": "A black and a white koi circling a lotus flower, in a flat, ink-outlined style.",
-   "body": "Made in Blender with a 2D, toon-shaded look: two koi forming a yin-yang around a pink lotus, over layered blue water shapes.",
+   "summary": "A black and a white koi , symbolizing Yin Yang, circling a lotus flower, in a flat, ink-outlined style.",
+   "body": "Modeled a black koi and a white koi, a lily flower and water in Blender, with toon materials and Grease Pencil Line Art outlines for a 2D illustration look. Optimized the scene from 278,000 to 59,000 triangles to speed up the Line Art, and rendered a 5-second turntable in EEVEE. Released on Gumroad.",
    "link": "",
-   "links": [],
+   "links": [
+    {
+     "label": "Download for free! (Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/Koi_Fish",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/QxGEex"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pRGno"
+    }
+   ],
    "media": [
+    {
+     "id": "images/koi-fish-8dlb5.gif",
+     "kind": "image",
+     "name": "Koi_Fish.gif",
+     "stage": "Process"
+    },
     {
      "id": "images/koi-yin-yang.jpg",
      "kind": "image",
      "stage": "Final render"
+    },
+    {
+     "id": "images/koi-fish-r647w.png",
+     "kind": "image",
+     "name": "Koi Fish.png",
+     "stage": "Process"
     }
    ],
    "i18n": {
     "es": {
      "title": "Koi Yin-Yang",
      "tag": "Ilustración",
-     "summary": "Un koi negro y uno blanco girando alrededor de una flor de loto, en un estilo plano con contornos de tinta.",
-     "body": "Hecho en Blender con un acabado 2D tipo toon: dos koi formando un yin-yang alrededor de un loto rosado, sobre capas de agua azul."
+     "summary": "Un koi negro y uno blanco, Yin y Yang, girando alrededor de una flor de loto, en un estilo plano con contornos de tinta.",
+     "body": "Modelé en Blender un koi negro y un koi blanco, una flor de loto y el agua, con materiales estilo caricatura y contornos de Grease Pencil Line Art para un estilo de ilustración 2D. Optimicé la escena de 278,000 a 59,000 triángulos para acelerar el Line Art y rendericé una animación giratoria de 5 segundos en EEVEE. Disponible en Gumroad.",
+     "media": {},
+     "links": {
+      "https://ashpim.gumroad.com/l/Koi_Fish": "Descarga gratis (Gumroad)"
+     }
     },
     "zh": {
      "title": "锦鲤阴阳",
-     "tag": "插画",
+     "tag": "插画 · 动画",
      "summary": "一黑一白两条锦鲤环绕莲花，采用扁平的墨线描边风格。",
-     "body": "在 Blender 中以 2D 卡通着色风格制作：两条锦鲤围绕粉色莲花组成阴阳图案，下方是层叠的蓝色水纹。"
+     "body": "我在 Blender 中制作了一条黑色锦鲤、一条白色锦鲤、一朵睡莲和水面，使用卡通材质和蜡笔（Grease Pencil）线稿描边，营造 2D 插画效果。为了加快线稿计算，我把场景从 278,000 个三角面优化到 59,000 个，并用 EEVEE 渲染了 5 秒的 360° 旋转动画。已在 Gumroad 上架。",
+     "media": {},
+     "links": {
+      "https://ashpim.gumroad.com/l/Koi_Fish": "免费下载！（Gumroad）"
+     }
     }
-   }
+   },
+   "coverId": "",
+   "award": "",
+   "coverPos": "",
+   "process": false
   },
   {
    "id": "b12",
