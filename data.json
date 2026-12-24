@@ -1513,14 +1513,40 @@
    "year": "",
    "tag": "Character",
    "summary": "A round, big-eyed carrot with blushing cheeks.",
-   "body": "A cute carrot character modeled and rendered in Blender, with large glossy eyes, painted stripes and a leafy top.",
+   "body": "A cute carrot character modeled and rendered in Blender, with large glossy eyes, painted stripes and a leafy top. Kept it light at about 6,000 triangles and rendered a turntable in Cycles with studio lighting. Released on Gumroad.",
    "link": "",
-   "links": [],
+   "links": [
+    {
+     "label": "Download for free! (Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/Cute_Carrot",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/Y8rbed"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pRG8Y"
+    }
+   ],
    "media": [
+    {
+     "id": "images/cutecarrot-zsnyk.gif",
+     "kind": "image",
+     "name": "CuteCarrot.gif",
+     "stage": "Process"
+    },
     {
      "id": "images/carrot-buddy.jpg",
      "kind": "image",
      "stage": "Final render"
+    },
+    {
+     "id": "images/cute-carrot-render-v2kpz.png",
+     "kind": "image",
+     "name": "Cute_Carrot_Render.png",
+     "stage": "Process"
     }
    ],
    "i18n": {
@@ -1528,15 +1554,27 @@
      "title": "Amiguito Zanahoria",
      "tag": "Personaje",
      "summary": "Una zanahoria redonda de ojos grandes y mejillas sonrojadas.",
-     "body": "Un tierno personaje zanahoria modelado y renderizado en Blender, con grandes ojos brillantes, rayas pintadas y hojas en la cabeza."
+     "body": "Un tierno personaje zanahoria modelado y renderizado en Blender, con grandes ojos brillantes, rayas pintadas y hojas en la cabeza. Lo mantuve ligero, con unos 6,000 triángulos, y rendericé una animación giratoria en Cycles con iluminación de estudio. Disponible en Gumroad.",
+     "media": {},
+     "links": {
+      "https://ashpim.gumroad.com/l/Cute_Carrot": "Descarga gratis (Gumroad)"
+     }
     },
     "zh": {
      "title": "胡萝卜小伙伴",
      "tag": "角色",
      "summary": "一根圆滚滚、大眼睛、脸颊泛红的胡萝卜。",
-     "body": "在 Blender 中建模并渲染的可爱胡萝卜角色，有着闪亮的大眼睛、彩绘条纹和叶子头顶。"
+     "body": "在 Blender 中建模并渲染的可爱胡萝卜角色，有着闪亮的大眼睛、彩绘条纹和叶子头顶。模型很轻量，约 6,000 个三角面，并用 Cycles 在影棚灯光下渲染了 360° 旋转动画。已在 Gumroad 上架。",
+     "media": {},
+     "links": {
+      "https://ashpim.gumroad.com/l/Cute_Carrot": "免费下载！（Gumroad）"
+     }
     }
-   }
+   },
+   "coverId": "",
+   "award": "",
+   "coverPos": "",
+   "process": false
   },
   {
    "id": "b9",
