@@ -1916,15 +1916,25 @@
    "id": "b12",
    "section": "blender",
    "group": "3d",
-   "title": "Frog Raincoat Girl",
+   "title": "Rana Girl – Frog Raincoat Girl",
    "year": "2026",
    "tag": "Character · First reference build",
    "summary": "My first character built in Blender from a reference: a girl in a frog-hood raincoat, from 2D sketch to 3D.",
    "body": "My first time building a character in Blender from a reference. I started from a 2D sketch and turned it into a full 3D model: a girl with blue hair in an oversized green raincoat with a frog hood, drawstrings, pockets and rain boots, standing in a small puddle.\n\nThe challenge was keeping the charm of the drawing, like the big frog eyes, the soft silhouette and her shy smile, while giving everything volume and a soft, padded fabric look. Press play to compare the reference with the final render.",
    "link": "",
-   "links": [],
+   "links": [
+    {
+     "label": "Download for free (Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/Rana_Girl_RainCoat_Character",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/q0OR4e"
+    }
+   ],
    "process": true,
-   "coverId": "images/frog-girl-render.jpg",
+   "coverId": "images/rana-girl-3lxuk.gif",
    "media": [
     {
      "id": "images/frog-girl-sketch.jpg",
@@ -1939,11 +1949,23 @@
      "stage": "Final render",
      "time": "Step 2",
      "caption": "The finished 3D character, modeled and rendered in Blender."
+    },
+    {
+     "id": "images/rana-render-rk27r.png",
+     "kind": "image",
+     "name": "Rana_Render.png",
+     "stage": "Process"
+    },
+    {
+     "id": "images/rana-girl-3lxuk.gif",
+     "kind": "image",
+     "name": "Rana_girl.gif",
+     "stage": "Process"
     }
    ],
    "i18n": {
     "es": {
-     "title": "Chica del Impermeable de Rana",
+     "title": "Rana Girl – Niña con Impermeable de Rana",
      "tag": "Personaje · Primer modelo con referencia",
      "summary": "Mi primer personaje hecho en Blender a partir de una referencia: una chica con impermeable de capucha de rana, del boceto 2D al 3D.",
      "body": "Mi primera vez construyendo un personaje en Blender a partir de una referencia. Partí de un boceto 2D y lo convertí en un modelo 3D completo: una chica de pelo azul con un impermeable verde enorme con capucha de rana, cordones, bolsillos y botas de lluvia, de pie en un pequeño charco.\n\nEl reto fue conservar el encanto del dibujo, como los grandes ojos de rana, la silueta suave y su sonrisa tímida, mientras le daba volumen a todo y un aspecto de tela suave y acolchada. Dale play para comparar la referencia con el render final.",
@@ -1956,10 +1978,13 @@
        "time": "Paso 2",
        "caption": "El personaje 3D terminado, modelado y renderizado en Blender."
       }
+     },
+     "links": {
+      "https://ashpim.gumroad.com/l/Rana_Girl_RainCoat_Character": "Descargar gratis (Gumroad)"
      }
     },
     "zh": {
-     "title": "青蛙雨衣女孩",
+     "title": "Rana Girl – 青蛙雨衣女孩",
      "tag": "角色 · 第一次参照建模",
      "summary": "我第一次在 Blender 中参照草图建模的角色：穿着青蛙兜帽雨衣的女孩，从 2D 草图到 3D。",
      "body": "这是我第一次在 Blender 中参照图稿制作角色。我从一张 2D 草图出发，把它做成完整的 3D 模型：一个蓝发女孩，穿着宽大的绿色青蛙兜帽雨衣，有抽绳、口袋和雨靴，站在一个小水坑里。\n\n难点在于保留原画的可爱之处，比如青蛙的大眼睛、柔和的轮廓和她害羞的微笑，同时让一切都有立体感，呈现柔软蓬松的布料质感。点击播放，对比参考图与最终渲染。",
@@ -1972,6 +1997,9 @@
        "time": "第 2 步",
        "caption": "完成的 3D 角色，在 Blender 中建模并渲染。"
       }
+     },
+     "links": {
+      "https://ashpim.gumroad.com/l/Rana_Girl_RainCoat_Character": "免费下载 (Gumroad)"
      }
     }
    },
