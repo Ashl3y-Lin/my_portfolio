@@ -1376,34 +1376,71 @@
    "id": "b2",
    "section": "blender",
    "group": "3d",
-   "title": "Caped Wanderer",
+   "title": "Sky Child – Stylized Rigged Character (Fan Art)",
    "year": "",
-   "tag": "Character",
-   "summary": "A masked traveler in a flowing coral cape, holding a golden staff.",
-   "body": "Character modeled and rendered in Blender: a white masked figure with a windswept cape, scarf, tall boots and a golden staff, on a round display base.",
+   "tag": "Character · Fan art",
+   "summary": "Fan art of a Sky child from Sky: Children of the Light by thatgamecompany.",
+   "body": "I modeled the character in Blender with its flowing cape and staff, then rigged the body and cape for posing. Rendered in Cycles.",
    "link": "",
-   "links": [],
+   "links": [
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/kwZ1J6"
+    }
+   ],
    "media": [
+    {
+     "id": "images/skyman-walk-gn25z.gif",
+     "kind": "image",
+     "name": "SkyMan_Walk.gif",
+     "stage": "Process"
+    },
     {
      "id": "images/caped-wanderer.jpg",
      "kind": "image",
      "stage": "Final render"
+    },
+    {
+     "id": "images/skyman-pose-ff6d9.gif",
+     "kind": "image",
+     "name": "Skyman_pose.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/walking-render-q7v00.png",
+     "kind": "image",
+     "name": "Walking_Render.png",
+     "stage": "Process"
+    },
+    {
+     "id": "images/skyman-render-77bkv.png",
+     "kind": "image",
+     "name": "Skyman_render.png",
+     "stage": "Process"
     }
    ],
    "i18n": {
     "es": {
-     "title": "Viajero con Capa",
-     "tag": "Personaje",
-     "summary": "Un viajero enmascarado con una capa coral ondeante y un báculo dorado.",
-     "body": "Personaje modelado y renderizado en Blender: una figura blanca enmascarada con una capa al viento, bufanda, botas altas y un báculo dorado, sobre una base redonda de exhibición."
+     "title": "Sky Child – Personaje Estilizado con Rig (Fan Art)",
+     "tag": "Personaje · Fan art",
+     "summary": "Fan art de un niño de luz de Sky: Children of the Light de thatgamecompany.",
+     "body": "Modelé el personaje en Blender con su capa y su bastón, y le hice el rig al cuerpo y a la capa para poder posarlo. Renderizado en Cycles.",
+     "media": {},
+     "links": {}
     },
     "zh": {
-     "title": "披风旅人",
+     "title": "Sky Child – 风格化绑定角色（同人作品）",
      "tag": "角色",
-     "summary": "一位身披珊瑚色斗篷、手持金色法杖的蒙面旅人。",
-     "body": "在 Blender 中建模并渲染的角色：白色蒙面身影，随风飘扬的斗篷、围巾、长靴和金色法杖，立于圆形展示底座上。"
+     "summary": "这是 thatgamecompany 游戏《Sky 光·遇》中光之子的同人作品。",
+     "body": "我在 Blender 中建模了角色、斗篷和法杖，并为身体和斗篷绑定了骨骼，可以摆姿势。使用 Cycles 渲染。",
+     "media": {},
+     "links": {}
     }
-   }
+   },
+   "award": "",
+   "coverPos": "",
+   "process": false,
+   "coverId": ""
   },
   {
    "id": "b3",
@@ -1442,35 +1479,59 @@
    "id": "b4",
    "section": "blender",
    "group": "3d",
-   "title": "Twin-Tail Fighter",
+   "title": "Diamond Girl – Stylized Rigged Character (Fan Art)",
    "year": "",
-   "tag": "Character",
+   "tag": "Character · Fan art",
    "summary": "A stylized figure with long twin tails decorated with orange diamonds.",
    "body": "Character modeled and rendered in Blender: a confident pose, long sculpted twin tails, a black and orange outfit with diamond details, and an orange display base.",
    "link": "",
-   "links": [],
+   "links": [
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/ayLrxJ"
+    }
+   ],
    "media": [
+    {
+     "id": "images/girl-cool-z6ixp.gif",
+     "kind": "image",
+     "name": "Girl_Cool.gif",
+     "stage": "Process"
+    },
     {
      "id": "images/twin-tail-fighter.jpg",
      "kind": "image",
      "stage": "Final render"
+    },
+    {
+     "id": "images/girl-cool-hn5c2.png",
+     "kind": "image",
+     "name": "Girl_Cool.png",
+     "stage": "Process"
     }
    ],
    "coverPos": "top",
    "i18n": {
     "es": {
-     "title": "Luchadora de Coletas",
+     "title": "Diamond Girl – Personaje Estilizado con Rig (Fan Art)",
      "tag": "Personaje",
      "summary": "Una figura estilizada con largas coletas decoradas con rombos naranjas.",
-     "body": "Personaje modelado y renderizado en Blender: una pose segura, largas coletas esculpidas, un traje negro y naranja con detalles de rombos y una base naranja."
+     "body": "Personaje modelado y renderizado en Blender: una pose segura, largas coletas esculpidas, un traje negro y naranja con detalles de rombos y una base naranja.",
+     "media": {},
+     "links": {}
     },
     "zh": {
-     "title": "双马尾战士",
+     "title": "Diamond Girl – 风格化绑定角色（同人作品）",
      "tag": "角色",
      "summary": "一个风格化角色，长长的双马尾上点缀着橙色菱形。",
-     "body": "在 Blender 中建模并渲染的角色：自信的姿势、雕刻出的长双马尾、带菱形细节的黑橙服装，以及橙色底座。"
+     "body": "在 Blender 中建模并渲染的角色：自信的姿势、雕刻出的长双马尾、带菱形细节的黑橙服装，以及橙色底座。",
+     "media": {},
+     "links": {}
     }
-   }
+   },
+   "coverId": "",
+   "award": "",
+   "process": false
   },
   {
    "id": "b5",
