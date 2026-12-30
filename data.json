@@ -1542,12 +1542,29 @@
    "summary": "A chibi character in a fox-eared hood with button eyes.",
    "body": "Chibi character modeled and rendered in Blender: a fox-eared hood and tail-like cape, button eyes, a bow and a wooden display base.",
    "link": "",
-   "links": [],
+   "links": [
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/zzX1kD"
+    }
+   ],
    "media": [
+    {
+     "id": "images/hooded-girl-zfdim.gif",
+     "kind": "image",
+     "name": "Hooded Girl.gif",
+     "stage": "Process"
+    },
     {
      "id": "images/fox-hood-girl.jpg",
      "kind": "image",
      "stage": "Final render"
+    },
+    {
+     "id": "images/hooded-girl-aupp3.png",
+     "kind": "image",
+     "name": "Hooded Girl.png",
+     "stage": "Process"
     }
    ],
    "i18n": {
@@ -1566,7 +1583,8 @@
    },
    "award": "",
    "coverPos": "",
-   "process": false
+   "process": false,
+   "coverId": ""
   },
   {
    "id": "b4",
