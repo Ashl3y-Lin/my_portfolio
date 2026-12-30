@@ -369,6 +369,64 @@
  ],
  "projects": [
   {
+   "id": "b1",
+   "section": "blender",
+   "title": "Antlered Mage",
+   "year": "2026",
+   "tag": "Character",
+   "summary": "A stylized antlered character with a staff, standing on a glowing summoning circle.",
+   "body": "Character modeled and rendered in Blender: a masked figure with large antlers, a flowing coral cloak, a staff with a red ribbon and a magic circle on the ground.",
+   "link": "",
+   "links": [
+    {
+     "label": "Download it! (from Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/DeerCharacter_by_PIM_ASH",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/AoQARm"
+    },
+    {
+     "label": "Sketchfab",
+     "url": "https://skfb.ly/pQGCq"
+    }
+   ],
+   "media": [
+    {
+     "id": "images/turnable-render-njjk6.gif",
+     "kind": "image",
+     "name": "Turnable_Render.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/deercharacter-render-w47em.png",
+     "kind": "image",
+     "name": "DeerCharacter_Render.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "3d",
+   "i18n": {
+    "es": {
+     "title": "Maga con Astas",
+     "tag": "Personaje",
+     "summary": "Un personaje estilizado con astas y un báculo, de pie sobre un círculo mágico luminoso.",
+     "body": "Personaje modelado y renderizado en Blender: una figura enmascarada con grandes astas, una capa coral ondeante, un báculo con un listón rojo y un círculo mágico en el suelo."
+    },
+    "zh": {
+     "title": "鹿角法师",
+     "tag": "角色",
+     "summary": "一个手持法杖、站在发光召唤阵上的风格化鹿角角色。",
+     "body": "在 Blender 中建模并渲染的角色：戴着面具、长着巨大鹿角的身影，飘动的珊瑚色斗篷，系着红色丝带的法杖，以及地面上的魔法阵。"
+    }
+   },
+   "coverId": "",
+   "award": "",
+   "coverPos": "",
+   "process": false
+  },
+  {
    "id": "pmy0wev2ymonb",
    "section": "blender",
    "title": "Baozi – Steamed Bun 3D",
@@ -499,64 +557,6 @@
      }
     }
    }
-  },
-  {
-   "id": "b1",
-   "section": "blender",
-   "title": "Antlered Mage",
-   "year": "",
-   "tag": "Character",
-   "summary": "A stylized antlered character with a staff, standing on a glowing summoning circle.",
-   "body": "Character modeled and rendered in Blender: a masked figure with large antlers, a flowing coral cloak, a staff with a red ribbon and a magic circle on the ground.",
-   "link": "",
-   "links": [
-    {
-     "label": "Download it! (from Gumroad)",
-     "url": "https://ashpim.gumroad.com/l/DeerCharacter_by_PIM_ASH",
-     "big": true
-    },
-    {
-     "label": "ArtStation",
-     "url": "https://www.artstation.com/artwork/AoQARm"
-    },
-    {
-     "label": "Sketchfab",
-     "url": "https://skfb.ly/pQGCq"
-    }
-   ],
-   "media": [
-    {
-     "id": "images/turnable-render-njjk6.gif",
-     "kind": "image",
-     "name": "Turnable_Render.gif",
-     "stage": "Process"
-    },
-    {
-     "id": "images/deercharacter-render-w47em.png",
-     "kind": "image",
-     "name": "DeerCharacter_Render.png",
-     "stage": "Process"
-    }
-   ],
-   "group": "3d",
-   "i18n": {
-    "es": {
-     "title": "Maga con Astas",
-     "tag": "Personaje",
-     "summary": "Un personaje estilizado con astas y un báculo, de pie sobre un círculo mágico luminoso.",
-     "body": "Personaje modelado y renderizado en Blender: una figura enmascarada con grandes astas, una capa coral ondeante, un báculo con un listón rojo y un círculo mágico en el suelo."
-    },
-    "zh": {
-     "title": "鹿角法师",
-     "tag": "角色",
-     "summary": "一个手持法杖、站在发光召唤阵上的风格化鹿角角色。",
-     "body": "在 Blender 中建模并渲染的角色：戴着面具、长着巨大鹿角的身影，飘动的珊瑚色斗篷，系着红色丝带的法杖，以及地面上的魔法阵。"
-    }
-   },
-   "coverId": "",
-   "award": "",
-   "coverPos": "",
-   "process": false
   },
   {
    "id": "pmy0dofswzvva",
@@ -1377,7 +1377,7 @@
    "section": "blender",
    "group": "3d",
    "title": "Sky Child – Stylized Rigged Character (Fan Art)",
-   "year": "",
+   "year": "2026",
    "tag": "Character · Fan art",
    "summary": "Fan art of a Sky child from Sky: Children of the Light by thatgamecompany.",
    "body": "I modeled the character in Blender with its flowing cape and staff, then rigged the body and cape for posing. Rendered in Cycles.",
@@ -1447,7 +1447,7 @@
    "section": "blender",
    "group": "3d",
    "title": "Fox Hood Girl",
-   "year": "",
+   "year": "2026",
    "tag": "Character",
    "summary": "A chibi character in a fox-eared hood with button eyes.",
    "body": "Chibi character modeled and rendered in Blender: a fox-eared hood and tail-like cape, button eyes, a bow and a wooden display base.",
@@ -1473,14 +1473,17 @@
      "summary": "戴着狐狸耳朵兜帽、有着纽扣眼睛的 Q 版角色。",
      "body": "在 Blender 中建模并渲染的 Q 版角色：狐耳兜帽、尾巴造型的斗篷、纽扣眼睛、蝴蝶结和木质展示底座。"
     }
-   }
+   },
+   "award": "",
+   "coverPos": "",
+   "process": false
   },
   {
    "id": "b4",
    "section": "blender",
    "group": "3d",
    "title": "Diamond Girl – Stylized Rigged Character (Fan Art)",
-   "year": "",
+   "year": "2026",
    "tag": "Character · Fan art",
    "summary": "A stylized figure with long twin tails decorated with orange diamonds.",
    "body": "Character modeled and rendered in Blender: a confident pose, long sculpted twin tails, a black and orange outfit with diamond details, and an orange display base.",
@@ -1538,7 +1541,7 @@
    "section": "blender",
    "group": "3d",
    "title": "Leek Trio",
-   "year": "",
+   "year": "2026",
    "tag": "Character",
    "summary": "Three leek characters, each with its own attitude: cool, curious and nervous.",
    "body": "Three vegetable characters modeled and rendered in Blender, with soft, matte materials and expressive faces.",
@@ -1564,14 +1567,17 @@
      "summary": "三个大葱角色，各有性格：酷、好奇、紧张。",
      "body": "在 Blender 中建模并渲染的三个蔬菜角色，采用柔和的哑光材质和富有表情的脸。"
     }
-   }
+   },
+   "award": "",
+   "coverPos": "",
+   "process": false
   },
   {
    "id": "b6",
    "section": "blender",
    "group": "3d",
    "title": "Carrot Buddy",
-   "year": "",
+   "year": "2026",
    "tag": "Character",
    "summary": "A round, big-eyed carrot with blushing cheeks.",
    "body": "A cute carrot character modeled and rendered in Blender, with large glossy eyes, painted stripes and a leafy top. Kept it light at about 6,000 triangles and rendered a turntable in Cycles with studio lighting. Released on Gumroad.",
@@ -1642,7 +1648,7 @@
    "section": "blender",
    "group": "3d",
    "title": "Little Knight",
-   "year": "",
+   "year": "2026",
    "tag": "Character",
    "summary": "A tiny armored knight with glowing eyes, a spear and a shield.",
    "body": "Chibi knight modeled and rendered in Blender, in grayscale armor with a cape, a spear with a banner and a small blue flag on the helmet.",
@@ -1711,7 +1717,7 @@
    "section": "blender",
    "group": "3d",
    "title": "Boy with Twin Dogs",
-   "year": "",
+   "year": "2026",
    "tag": "Character",
    "summary": "A chibi boy holding a white dog, with a black dog at his feet.",
    "body": "Chibi character modeled and rendered in Blender, with glossy spiky hair, a black uniform and two small dog companions on a pink base.",
@@ -1737,14 +1743,17 @@
      "summary": "一个抱着白色小狗的 Q 版男孩，脚边还有一只黑色小狗。",
      "body": "在 Blender 中建模并渲染的 Q 版角色，有着光亮的刺猬头、黑色制服，以及站在粉色底座上的两只小狗伙伴。"
     }
-   }
+   },
+   "award": "",
+   "coverPos": "",
+   "process": false
   },
   {
    "id": "b11",
    "section": "blender",
    "group": "3d",
    "title": "Night Abduction",
-   "year": "",
+   "year": "2026",
    "tag": "Scene",
    "summary": "A UFO beaming up a cow in a moonlit pine forest.",
    "body": "A full scene built in Blender: a flying saucer with an alien pilot, a floating cow, a textured grass field and layered pine trees.",
@@ -1770,7 +1779,10 @@
      "summary": "月光下的松林里，一架飞碟正把一头奶牛吸上天空。",
      "body": "在 Blender 中搭建的完整场景：载着外星驾驶员的飞碟、漂浮的奶牛、有纹理的草地和层层松树。"
     }
-   }
+   },
+   "award": "",
+   "coverPos": "",
+   "process": false
   },
   {
    "id": "v1",
@@ -1848,7 +1860,7 @@
    "section": "blender",
    "group": "3d",
    "title": "Frog Raincoat Girl",
-   "year": "",
+   "year": "2026",
    "tag": "Character · First reference build",
    "summary": "My first character built in Blender from a reference: a girl in a frog-hood raincoat, from 2D sketch to 3D.",
    "body": "My first time building a character in Blender from a reference. I started from a 2D sketch and turned it into a full 3D model: a girl with blue hair in an oversized green raincoat with a frog hood, drawstrings, pockets and rain boots, standing in a small puddle.\n\nThe challenge was keeping the charm of the drawing, like the big frog eyes, the soft silhouette and her shy smile, while giving everything volume and a soft, padded fabric look. Press play to compare the reference with the final render.",
@@ -1905,21 +1917,29 @@
       }
      }
     }
-   }
+   },
+   "award": "",
+   "coverPos": ""
   },
   {
    "id": "b13",
    "section": "blender",
    "group": "3d",
-   "title": "Little Archer",
-   "year": "",
+   "title": "Little Archer – Stylized 3D Archer (Fan Art)",
+   "year": "2026",
    "tag": "Character · Concept to 3D",
    "summary": "A small archer with a bow and quiver, turned from a 2D concept into a 3D figure.",
    "body": "A 3D character built in Blender from a 2D concept: a young archer with a cap, a scarf over the face, a quiver of arrows and a bow held across the body, displayed on a round base.\n\nI translated the flat, painterly concept into 3D, keeping the faceted shapes of the bow and hair and giving the character my own color palette of blues and greens. Press play to compare the concept with the final render.",
    "link": "",
-   "links": [],
+   "links": [
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/o0WPLq",
+     "big": true
+    }
+   ],
    "process": true,
-   "coverId": "images/little-archer-render.jpg",
+   "coverId": "images/archer-bb21j.gif",
    "media": [
     {
      "id": "images/little-archer-concept.jpg",
@@ -1934,11 +1954,24 @@
      "stage": "Final render",
      "time": "Step 2",
      "caption": "The finished 3D character, modeled and rendered in Blender."
+    },
+    {
+     "id": "images/archer-render-x78jj.png",
+     "kind": "image",
+     "name": "Archer_Render.png",
+     "stage": "Process",
+     "caption": "Polished"
+    },
+    {
+     "id": "images/archer-bb21j.gif",
+     "kind": "image",
+     "name": "Archer.gif",
+     "stage": "Process"
     }
    ],
    "i18n": {
     "es": {
-     "title": "Pequeño Arquero",
+     "title": "Pequeño Arquero - Arquero 3D Estilizado (Fan Art)",
      "tag": "Personaje · Del concepto al 3D",
      "summary": "Un pequeño arquero con arco y carcaj, llevado de un concepto 2D a una figura 3D.",
      "body": "Un personaje 3D construido en Blender a partir de un concepto 2D: un joven arquero con gorra, una bufanda sobre la cara, un carcaj de flechas y un arco cruzado sobre el cuerpo, sobre una base redonda.\n\nTraduje el concepto plano y pictórico al 3D, manteniendo las formas facetadas del arco y del pelo, y le di al personaje mi propia paleta de azules y verdes. Dale play para comparar el concepto con el render final.",
@@ -1951,10 +1984,13 @@
        "time": "Paso 2",
        "caption": "El personaje 3D terminado, modelado y renderizado en Blender."
       }
+     },
+     "links": {
+      "https://www.artstation.com/artwork/o0WPLq": "ArtStation"
      }
     },
     "zh": {
-     "title": "小弓箭手",
+     "title": "小弓箭手 - – 风格化 3D 弓箭手（同人作品）",
      "tag": "角色 · 从概念到 3D",
      "summary": "一个背着箭筒、手持弓的小弓箭手，从 2D 概念图变成 3D 模型。",
      "body": "在 Blender 中根据 2D 概念图制作的 3D 角色：一个戴帽子、用围巾遮住脸的年轻弓箭手，背着箭筒，弓横在身前，立于圆形底座上。\n\n我把平面、绘画风格的概念图转化为 3D，保留了弓和头发的多边形切面造型，并为角色换上了我自己的蓝绿配色。点击播放，对比概念图与最终渲染。",
@@ -1967,9 +2003,12 @@
        "time": "第 2 步",
        "caption": "完成的 3D 角色，在 Blender 中建模并渲染。"
       }
-     }
+     },
+     "links": {}
     }
-   }
+   },
+   "award": "",
+   "coverPos": ""
   },
   {
    "id": "v2",
