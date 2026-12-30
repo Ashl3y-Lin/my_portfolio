@@ -427,6 +427,63 @@
    "process": false
   },
   {
+   "id": "pmyab63qa8q78",
+   "section": "blender",
+   "title": "Mystery Guy Crow – Stylized 3D Character (Fan Art)",
+   "tag": "Character · Fan art",
+   "year": "2025",
+   "summary": "Mysterious",
+   "body": "A 3D fan art of a mysterious crow character design I found on Pinterest. I brought the design to life in Blender with a wide hat, a feathered cloak, a hooked staff and a giant full moon behind him, giving the scene an eerie, storybook mood. Modeled, shaded and rendered in Cycles.",
+   "link": "",
+   "media": [
+    {
+     "id": "images/crow-vyga5.gif",
+     "kind": "image",
+     "name": "Crow.gif",
+     "stage": "Process"
+    },
+    {
+     "id": "images/crow-render3-t72cj.png",
+     "kind": "image",
+     "name": "Crow_Render3.png",
+     "stage": "Process"
+    },
+    {
+     "id": "images/crow-render-iasve.png",
+     "kind": "image",
+     "name": "Crow_Render.png",
+     "stage": "Process"
+    }
+   ],
+   "group": "3d",
+   "links": [
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/EYbKBN",
+     "big": true
+    }
+   ],
+   "award": "",
+   "coverPos": "",
+   "process": false,
+   "i18n": {
+    "es": {
+     "media": {},
+     "title": "Mystery Guy Crow – Personaje 3D Estilizado (Fan Art)",
+     "summary": "Misterioso",
+     "body": "Un fan art 3D de un misterioso personaje cuervo que encontré en Pinterest. Le di vida en Blender con un sombrero ancho, una capa de plumas, un bastón con gancho y una enorme luna llena detrás, creando un ambiente misterioso, como de cuento. Modelado, con materiales y renderizado en Cycles.",
+     "links": {}
+    },
+    "zh": {
+     "media": {},
+     "title": "Mystery Guy Crow – 风格化 3D 角色（同人作品）",
+     "summary": "神秘",
+     "body": "这是我在 Pinterest 上看到的一个神秘乌鸦角色设计的 3D 同人作品。我在 Blender 中把它做成 3D：宽大的帽子、羽毛斗篷、带钩的长杖，以及身后巨大的满月，营造出神秘又像童话故事般的氛围。建模、材质并使用 Cycles 渲染。",
+     "links": {}
+    }
+   }
+  },
+  {
    "id": "pmy0wev2ymonb",
    "section": "blender",
    "title": "Baozi – Steamed Bun 3D",
