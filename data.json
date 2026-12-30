@@ -632,9 +632,42 @@
    "summary": "Three sausage characters rigged and animated in a 36-second vertical video.",
    "body": "Rigged in Blender, each with its own armature (9 to 16 bones: spine, arms, hands, legs and head, plus extra bones for hair, headband and jacket). Animated a 36-second vertical (9:16) video with camera movement and rendered it in Cycles.",
    "link": "",
-   "media": [],
+   "media": [
+    {
+     "id": "images/the-3-sausages-5ib9r.gif",
+     "kind": "image",
+     "name": "The_3_Sausages.gif",
+     "stage": "Render"
+    },
+    {
+     "id": "images/render4-ehxmv.png",
+     "kind": "image",
+     "name": "Render4.png",
+     "stage": "Render"
+    },
+    {
+     "id": "images/render3-nqjtc.png",
+     "kind": "image",
+     "name": "Render3.png",
+     "stage": "Render"
+    }
+   ],
    "group": "",
-   "links": [],
+   "links": [
+    {
+     "label": "Download! (Gumroad)",
+     "url": "https://ashpim.gumroad.com/l/Rigging_Sausages"
+    },
+    {
+     "label": "Animated Video",
+     "url": "https://youtu.be/s8niGlsQKq0",
+     "big": true
+    },
+    {
+     "label": "ArtStation",
+     "url": "https://www.artstation.com/artwork/xdqLA2"
+    }
+   ],
    "award": "",
    "coverPos": "",
    "process": false
